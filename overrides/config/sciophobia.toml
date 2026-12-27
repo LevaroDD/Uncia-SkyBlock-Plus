@@ -1,0 +1,5 @@
+# options: DEFAULT, HIDDEN, ALTERNATE, FULL
+# default: DEFAULT
+shadowStyle = "DEFAULT"
+# default: false
+forceStyle = false

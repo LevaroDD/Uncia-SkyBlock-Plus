@@ -1,0 +1,77 @@
+{
+    // The version of the config file. Do not change this unless you know what you are doing.
+    "rconfig:version": 4,
+    "enabled": true,
+    "onlyInSkyblock": true,
+    "hideVanillaTooltipData": true,
+    // Valid Values: NORMAL, NO_ICON, NOTHING
+    "nonSkyBlockItemMode": "NO_ICON",
+    "visuals": {
+        "spinny": false,
+        "vanillaBackground": false,
+        "forceDefaultVanillaBackground": false,
+        "skyBlockColor": true,
+        "replaceNoRarityColor": false,
+        // [Color Format: RGB]
+        "customNoRarityColor": 16777215,
+        "separators": true,
+        "shinyHolographic": true,
+        "alignedStats": false,
+        "colorStatName": false,
+        // Valid Values: NORMAL, HIDE, SIDE, SIDE_SHIFT
+        "extraStatsDisplay": "NORMAL"
+    },
+    "tags": {
+        "rarity": true,
+        "category": true,
+        "categoryModifier": false,
+        "stars": true,
+        "breakingPower": true,
+        "furniture": true,
+        "shardId": true,
+        "pet": true,
+        "petCandy": true
+    },
+    "pets": {
+        "petAbilities": true,
+        "petHeldItem": true,
+        "petLevel": true,
+        // Valid Values: SHORTENED, DECIMALS, INTEGER
+        "experienceFormat": "INTEGER",
+        // Valid Values: SHORTENED, DECIMALS, INTEGER
+        "maxExperienceFormat": "SHORTENED",
+        "petFavourite": true
+    },
+    "mining": {
+        "drillFuel": true,
+        "drillComponents": true,
+        "gemstoneSlots": true
+    },
+    "farming": {
+        "toolLevelBar": true
+    },
+    "fishing": {
+        "rodParts": true
+    },
+    "foraging": {
+        "boosters": true
+    },
+    "misc": {
+        "alignedItemAbility": false,
+        // Valid Values: OFF, INLINE, REPLACE
+        "clickIcons": "REPLACE",
+        "enchantedBookNames": true,
+        "skillLevelBar": true,
+        "itemEnchants": false,
+        "romanEnchant": true,
+        "smallEnchantText": true,
+        "enchantNameBackground": false,
+        "centerEnchantments": true,
+        "stackingProgress": true,
+        "ultimateEnchantmentColor": "{\"colors\":[16733695],\"direction\":\"RIGHT\",\"speed\":1}",
+        "normalEnchantmentColor": "{\"colors\":[4561919],\"direction\":\"RIGHT\",\"speed\":1}",
+        "lockedEnchantmentLevelColor": "{\"colors\":[11059154],\"direction\":\"RIGHT\",\"speed\":1}",
+        "normalEnchantmentLevelColor": "{\"colors\":[4561919],\"direction\":\"RIGHT\",\"speed\":1}",
+        "maxEnchantmentLevelColor": "{\"colors\":[16748544],\"direction\":\"RIGHT\",\"speed\":1}"
+    }
+}

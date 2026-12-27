@@ -1,0 +1,11 @@
+{
+	"enabled": false,
+	"renderSky": true,
+	"renderSunMoon": true,
+	"renderStars": true,
+	"renderOccluder": false,
+	"showOverworldForUnknownDimension": true,
+	"filteringMode": "NEAREST",
+	"debug": false,
+	"preloadTextures": false
+}

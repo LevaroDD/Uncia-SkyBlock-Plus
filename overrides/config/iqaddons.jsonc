@@ -1,0 +1,979 @@
+{
+    // The version of the config file. Do not change this unless you know what you are doing.
+    "rconfig:version": 0,
+    // Configure commands triggered by party chat messages
+    "partyCommands": {
+        // Allow party chat messages to trigger commands
+        "partyCommandsEnabled": true,
+        // Run /party warp when someone sends !warp
+        "partyCommandWarp": false,
+        // Transfer party leader to the requester
+        "partyCommandTransfer": false,
+        // Reply with the requester's ping in party chat
+        "partyCommandPing": false,
+        // Toggle /party settings allinvite when requested
+        "partyCommandAllInvite": false,
+        // Reply with the current server TPS in party chat
+        "partyCommandTps": false,
+        // Promote the requester
+        "partyCommandPromote": false,
+        // Kick the specified player from the party
+        "partyCommandKick": false,
+        // Start a Kuudra run (Tier 1–5) when requested
+        "partyCommandKuudra": true,
+        // Reply with your current chest counter percent
+        "partyCommandChests": true,
+        // Reply with your current run counter percent
+        "partyCommandRuns": true,
+        // Reply with your current profit counter percent
+        "partyCommandProfit": true,
+        // Reply with your best session and lifetime Kuudra times
+        "partyCommandPersonalBest": true
+    },
+    // Play a sound when someone joins your party
+    "partyJoinSound": true,
+    // Create and render waypoints from Patcher-formatted coordinates sent in chat
+    "waypointConfig": {
+        // Create and render waypoints from Patcher-formatted coordinates
+        "renderWaypoints": false,
+        /*
+         * How long waypoints stay on screen. Set to 0 to keep them until cleared/expired
+         * Range: 0 - 60
+         */
+        "waypointsDuration": 7,
+        /*
+         * Opacity of waypoint renders
+         * Range: 0 - 1
+         */
+        "waypointOpacity": 0.8,
+        /*
+         * Choose how waypoints are displayed
+         * Valid Values: SOLID, OUTLINE, BOTH
+         */
+        "waypointStyle": "OUTLINE"
+    },
+    /*
+     * Enable loadouts slot selection using keybinds
+     * Configure slot keybinds in Options → Controls → Keybinds
+     */
+    "loadoutsKeybinds": false,
+    // Block left and right clicks on the Close button in the Loadouts menu
+    "preventClosingLoadoutMenu": true,
+    // Play a sound after selecting a loadouts slot via keybind
+    "loadoutsSound": true,
+    /*
+     * Enable wardrobe slot selection using keybinds
+     * Configure slot keybinds in Options → Controls → Keybinds
+     */
+    "wardrobeKeybinds": false,
+    // Play a sound after selecting a wardrobe slot via keybind
+    "wardrobeSound": true,
+    // Track your arrow type and quantity on the HUD
+    "arrowTracker": false,
+    // Show notifications when you're running out of or out of arrows
+    "arrowTrackerNotifications": true,
+    /*
+     * Always: Shows the last tracked arrow data always
+     * Shooting: Only appears when you are holding a bow
+     * Valid Values: ALWAYS, ONLY_SHOOTING
+     */
+    "arrowTrackerVisibility": "ALWAYS",
+    // Send a alert when you being kicked into the limbo
+    "limboAlert": false,
+    // Fix the fishing hook getting stuck when throwing the rod
+    "fixFishingHook": true,
+    // Disable the sound played when casting a fishing rod
+    "muteFishingCastSound": false,
+    // Disable the annoying Rend Terminator cooldown sound/chat message
+    "muteTerminatorCooldownSound": true,
+    // Global chat with every IQ user, mirrored to the IQ Discord. Use /iqc <message> or /iqc toggle
+    "iqChat": false,
+    // Show messages written in the IQ Discord channel in IQ Chat
+    "iqChatShowDiscord": true,
+    // Play a sound when someone writes your name in IQ Chat
+    "iqChatMentionSound": true,
+    // Show your Kuudra run status on Discord Rich Presence
+    "discordRichPresence": false,
+    /*
+     * Top line while you are in a Kuudra run
+     * Valid Values: Off, Tier, Phase, TierAndPhase, PowerRank, PowerPoints, PB, Completions, Wins, TopTen, SessionRuns, Party
+     */
+    "rpcRunLine1": "Tier",
+    /*
+     * Bottom line while you are in a Kuudra run
+     * Valid Values: Off, Tier, Phase, TierAndPhase, PowerRank, PowerPoints, PB, Completions, Wins, TopTen, SessionRuns, Party
+     */
+    "rpcRunLine2": "Phase",
+    /*
+     * Top line between runs
+     * Valid Values: Off, Tier, Phase, TierAndPhase, PowerRank, PowerPoints, PB, Completions, Wins, TopTen, SessionRuns, Party
+     */
+    "rpcLobbyLine1": "SessionRuns",
+    /*
+     * Bottom line between runs
+     * Valid Values: Off, Tier, Phase, TierAndPhase, PowerRank, PowerPoints, PB, Completions, Wins, TopTen, SessionRuns, Party
+     */
+    "rpcLobbyLine2": "Party",
+    /*
+     * Text shown when hovering the IQ logo. Off keeps IQ Addons
+     * Valid Values: Off, Tier, Phase, TierAndPhase, PowerRank, PowerPoints, PB, Completions, Wins, TopTen, SessionRuns, Party
+     */
+    "rpcImageText": "Off",
+    // Show the run and session timer
+    "rpcShowTimer": true,
+    // Add a My profile button that opens your kuudra.net profile
+    "rpcProfileButton": false,
+    "Kuudra Utilities": {
+        // Compete with every IQ user on the Infernal Kuudra leaderboard, also shown on our Discord and website (/iq lb)
+        "kuudraWrLeaderboard": true,
+        // Run tracking, World Record alerts and which rankings you use
+        "kuudraWrLeaderboardConfig": {
+            // Sends your finished Infernal runs to IQ. Every ranking is built from them
+            "wrTrackRuns": true,
+            // Chat message when someone beats or ties a World Record
+            "wrRecordAlert": true,
+            // Plays a sound with the record alert
+            "wrSoundAlert": true,
+            // Tells you right after your run when it beats a World Record, before the server confirms it
+            "wrPossibleWrMessage": true,
+            // In /iq lb, shows only the best run of each party, so one party takes one spot
+            "wrBestRunPerParty": true,
+            // Shows the record icon before the names of current record holders in chat
+            "wrShowRecordIcons": true,
+            // Record alerts for the Daily category
+            "wrAlertDaily": true,
+            // Record alerts for the Weekly category
+            "wrAlertWeekly": true,
+            // Record alerts for the Monthly category
+            "wrAlertMonthly": true,
+            // Record alerts for the Lifetime category
+            "wrAlertLifetime": true,
+            // Who finished the most Infernal runs in the Daily, Weekly and Monthly. Command: /iq lb completions
+            "lbCompletions": true,
+            // Points from every top 10 in WRs and Completions. Command: /iq points
+            "lbPowerRanking": true,
+            // All-time averages like run time, pull time and supply pickup. Command: /iq stats
+            "lbPlayerStats": true,
+            // Shows the IQ profile of each player who joins your party, with a button to kick them
+            "lbProfileOnPartyJoin": true,
+            // Chat message when the Daily, Weekly and Monthly rankings reset (00:00 UTC-4)
+            "wrResetAlert": true,
+            // Chat message with the winners when a Daily, Weekly or Monthly ends. Hover it for the top 10
+            "wrResultsAlert": true
+        },
+        // Track your personal best Kuudra time and notify when beaten (/iq pb)
+        "personalBestTracker": true,
+        // Track your personal best time for each individual T5 Kuudra phase (/iq pbs)
+        "phaseSplitsPBTracker": true,
+        // Display an overlay with timings for each Kuudra phase
+        "customSplits": true,
+        // Customize the color of each phase of Custom Splits
+        "splitColorConfig": {
+            // Valid Values: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+            "title": "AQUA",
+            // Valid Values: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+            "supplies": "DARK_AQUA",
+            // Valid Values: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+            "build": "DARK_AQUA",
+            // Valid Values: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+            "eaten": "DARK_AQUA",
+            // Valid Values: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+            "stun": "DARK_AQUA",
+            // Valid Values: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+            "dps": "DARK_AQUA",
+            // Valid Values: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+            "skip": "DARK_AQUA",
+            // Valid Values: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+            "boss": "DARK_AQUA",
+            // Valid Values: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+            "overall": "DARK_AQUA",
+            // Valid Values: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+            "pace": "DARK_AQUA"
+        },
+        // Pace is the run time to beat so just set the best possible times in each phase.
+        "customSplitsBenchmarks": {
+            /*
+             * Preset best-possible Supplies split used in Pace calculation
+             * Range: 0 - 60
+             */
+            "supplies": 22.5,
+            /*
+             * Preset best-possible Build split used in Pace calculation
+             * Range: 0 - 60
+             */
+            "build": 12.5,
+            /*
+             * Preset best-possible Eaten split used in Pace calculation
+             * Range: 0 - 60
+             */
+            "eaten": 4.4,
+            /*
+             * Preset best-possible Stun split used in Pace calculation
+             * Range: 0 - 60
+             */
+            "stun": 0.0,
+            /*
+             * Preset best-possible DPS split used in Pace calculation
+             * Range: 0 - 60
+             */
+            "dps": 3.5,
+            /*
+             * Preset best-possible Skip split used in Pace calculation
+             * Range: 0 - 60
+             */
+            "skip": 4.6,
+            /*
+             * Preset best-possible Boss split used in Pace calculation
+             * Range: 0 - 60
+             */
+            "boss": 2.0
+        },
+        // Display an overlay that tracks all your kuudra runs and calculates profit when opening chests
+        "kuudraProfitTracker": true,
+        // Customize the color of each line in the Profit Tracker widget
+        "profitTrackerColorConfig": {
+            /*
+             * Color of the 'Profit Tracker' title text
+             * Valid Values: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+             */
+            "titleColor": "AQUA",
+            /*
+             * Color of the 'Profit:' label
+             * Valid Values: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+             */
+            "profitLabelColor": "WHITE",
+            /*
+             * Color of the 'Runs:' label
+             * Valid Values: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+             */
+            "runsLabelColor": "WHITE",
+            /*
+             * Color of the 'Chests:' label
+             * Valid Values: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+             */
+            "chestsLabelColor": "WHITE",
+            /*
+             * Color of the 'Rerolls:' label
+             * Valid Values: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+             */
+            "rerollsLabelColor": "WHITE",
+            /*
+             * Color of the 'Avg Time:' label
+             * Valid Values: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+             */
+            "avgTimeLabelColor": "WHITE",
+            /*
+             * Color of the 'Time:' label
+             * Valid Values: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+             */
+            "timeLabelColor": "WHITE",
+            /*
+             * Color of the 'Rate:' label
+             * Valid Values: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+             */
+            "rateLabelColor": "WHITE",
+            /*
+             * Color of the 'Tracking:' label
+             * Valid Values: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+             */
+            "trackingLabelColor": "WHITE"
+        },
+        // Customize visibility, pricing, faction, and value calculations for the Profit Tracker
+        "profitTrackerConfig": {
+            /*
+             * Minutes of inactivity before the Profit Tracker session automatically resets
+             * Range: 5 - 120
+             */
+            "sessionResetMinutes": 20,
+            /*
+             * Control when the profit tracker is visible
+             * Valid Values: KUUDRA_AREAS, ALWAYS
+             */
+            "profitTrackerVisibility": "KUUDRA_AREAS",
+            /*
+             * Choose how Bazaar prices are calculated for profit and chest value
+             * Valid Values: INSTA_SELL, SELL_ORDER
+             */
+            "bazaarPricingMode": "SELL_ORDER",
+            /*
+             * Select your Crimson Isle faction to improve profit calculations
+             * Valid Values: BARBARIAN, MAGE
+             */
+            "crimsonIsleFaction": "MAGE",
+            /*
+             * Choose how armor value is calculated in the profit tracker
+             * Valid Values: SALVAGE, AUCTION
+             */
+            "armorValueType": "SALVAGE",
+            /*
+             * Apply your Kuudra pet level bonus to profit calculations
+             * Range: 0 - 20
+             */
+            "kuudraPetBonus": 20,
+            /*
+             * Bonus from Lava Leech, Komodo and Tiamat shards
+             * Range: 0 - 15.6
+             */
+            "attributeBonus": 0.0,
+            // Hide the Profit Tracker widget while a Kuudra run is in progress. Only show at the beginning and end of runs
+            "hideWidgetDuringRunPhase": false
+        },
+        // Display a widget that tracks all kuudra chest until the limit of 60/60
+        "chestCounterTracker": true,
+        // Configure visibility and party announcements for the Chest Counter
+        "chestCounterConfig": {
+            /*
+             * Control when the chest counter is visible
+             * Valid Values: KUUDRA_AREAS, ALWAYS
+             */
+            "chestCounterVisibility": "KUUDRA_AREAS",
+            // Send reminders to party chat at milestones and when nearing the cap
+            "chestCounterPartyAnnouncements": true,
+            // Correct the chest count from the Croesus/Vesuvius pages you open and notify in chat when it changes
+            "chestCounterSmartTracking": true
+        },
+        // Show the value of each chest when opened
+        "chestValueWidget": true,
+        // Highlight already opened chests in Croesus and Vesuvius menus
+        "croesusHelper": true,
+        // Automatically start a new Kuudra run after the boss is defeated
+        "autoRequeue": true,
+        // Configure Auto Requeue options: delay, auto-stop and run time threshold
+        "autoRequeueConfig": {
+            /*
+             * Delay before requeueing (in ticks)
+             * Range: 1 - 50
+             */
+            "requeueDelay": 20,
+            // Pause Auto Requeue when a completed run hits your configured overall time target
+            "autoStopAutoRequeue": false,
+            /*
+             * Set the completed run time that will stop Auto Requeue (Current WR: 51s)
+             * Range: 1 - 180
+             */
+            "autoStopAutoRequeueOverallSeconds": 50.49
+        },
+        // Configure alerts for important Kuudra-related events
+        "kuudraNotifications": {
+            // Play a sound when a Kuudra notification is shown
+            "kuudraNotificationsSound": true,
+            // Show an alert when Elle asks to build the Ballista
+            "kuudraNotificationBuildStarted": false,
+            // Show an alert when Ichor Pool is cast
+            "kuudraNotificationIchorUsed": false,
+            // Show an alert for 'No Pre' party messages
+            "kuudraNotificationNoPre": true,
+            // Show an alert 4 seconds before the stun phase begins
+            "kuudraNotificationSosReminder": true,
+            // Show an alert when the Kuudra phase changes
+            "kuudraPhaseAlert": false,
+            // Show an alert when the Ballista is fully built
+            "kuudraNotificationBuildDone": false,
+            // Show an alert when supplies reach 6/6
+            "kuudraNotificationSuppliesDone": true,
+            // Show an alert when Human Cannonball is purchased
+            "kuudraNotificationCannonball": true,
+            // Show an alert if another player is already picking your supply
+            "supplyPickingAlert": true,
+            // Show an alert when a supply is dropped
+            "supplyDroppedTitle": true,
+            // Show an alert when you place a supply
+            "placedSupplyTitle": true,
+            // Show an alert when you finish picking up a supply
+            "supplyPickedUpTitle": true
+        },
+        // Announce ability usage in party chat
+        "abilityAnnounce": {
+            // Send "Spirit Spark Casted!" in party chat
+            "abilityAnnounceSpiritSpark": true,
+            // Send "Hollowed Rush Casted!" in party chat
+            "abilityAnnounceHollowedRush": true,
+            // Send "Raging Wind Casted!" in party chat
+            "abilityAnnounceRagingWind": true,
+            // Send "Ichor Pool Casted!" in party chat
+            "abilityAnnounceIchorPool": true,
+            // Send the amount of mana drained to party chat
+            "abilityAnnounceManaDrain": true
+        },
+        // Hide armor stands used for visual effects that don't provide useful information
+        "hideUselessArmorStands": true,
+        // Choose which decorative armor stands should be hidden from the Kuudra arena
+        "hideUselessArmorStandsConfig": {
+            // Hide the dropped balista pieces around the build area
+            "build": true,
+            // Hide the armour stand from right cannon
+            "rightCannon": false,
+            // Hide the armour stand from left cannon
+            "leftCannon": false,
+            // Hide the shop armour stand near Triangle
+            "shop": true,
+            // Hide other armour stands like bonemerangs, pets, etc
+            "others": false
+        },
+        // Prevent loading nametags from Kuudra mobs
+        "hideMobNametags": true,
+        // Hide Kuudra's vanilla boss bar during runs
+        "hideKuudraBossBar": false
+    },
+    "Phase 1 - Supplies": {
+        // Display an overlay that tracks all supply pickup times
+        "supplyTimers": true,
+        // Customize the Supply Times overlay title and countdown
+        "supplyTimesConfig": {
+            /*
+             * Choose the color used for the title
+             * Valid Values: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+             */
+            "supplyTimesTitleColor": "AQUA",
+            // Show a countdown in Kuudra Splits displaying how long remains until supplies spawn
+            "supplyTimerCountdown": true,
+            // Transform the countdown text into a movable HUD widget
+            "supplyTimerCountdownWidget": false,
+            // Show each player's "Supply placed" delay next to their time, colored by rating. Shows (?) when no message was sent
+            "supplyTimesPlacementDelay": false
+        },
+        // Replace the default supply title with a movable widget
+        "supplyProgressDisplay": true,
+        // Show pearl throw waypoints during the supply phase
+        "pearlWaypoints": true,
+        // Customize rendering, timing, and helper behavior for Pearl Waypoints
+        "pearlWaypointsConfig": {
+            /*
+             * Color for pearl waypoints
+             * [Color Format: RGBA]
+             */
+            "pearlWaypointColor": -16711681,
+            /*
+             * Adjust pearl waypoint marker size
+             * Range: -5 - 5
+             */
+            "pearlWaypointSize": -2,
+            /*
+             * Adjust the size of the text displayed on pearl waypoints
+             * Range: 0.02 - 0.12
+             */
+            "pearlWaypointsScale": 0.05,
+            /*
+             * Select your average ping used by trajectory pearl timers
+             * Lower ping = slower Higher ping = faster
+             * Range: 0 - 500
+             */
+            "pearlWaypointPingMs": 100,
+            /*
+             * Select your Kuudra Talisman tier used for trajectory pearl timers
+             * Valid Values: NONE, TIER_1, TIER_2, TIER_3
+             */
+            "pearlWaypointTalismanTier": "TIER_3",
+            /*
+             * Choose what pearl waypoints display: timer in milliseconds, seconds, or ticks
+             * Valid Values: TIMER_MS, TIMER_SECONDS, TIMER_TICKS
+             */
+            "pearlWaypointTimes": "TIMER_SECONDS",
+            /*
+             * Choose whether the pearl timer is rendered above or below the waypoint
+             * Valid Values: ABOVE, BELOW
+             */
+            "pearlWaypointTextPosition": "BELOW",
+            /*
+             * Choose how pearl waypoints are rendered
+             * Valid Values: FULL_BLOCK, FILLED_OUTLINE, BLOCK_OUTLINE, SQUARE, CIRCLE
+             */
+            "pearlWaypointRenderStyle": "SQUARE",
+            // Toggle the outlined blocks showing good positions in supplies phase
+            "pearlWaypointBlockOutlines": true,
+            // Play a sound and make waypoint green when it's time to throw the pearl
+            "pearlThrowAlert": true,
+            // Highlight Pearl Waypoint area bounds for tuning and debugging
+            "pearlWaypointAreaDebug": false,
+            // Show additional controls for adjusting Flat Pearl waypoint offsets
+            "pearlWaypointOffsets": false,
+            /*
+             * Vertical offset for Flat Pearl waypoints in the X area. 100 = 1 block
+             * Range: -100 - 100
+             */
+            "pearlFlatXAreaYOffset": 0,
+            /*
+             * Vertical offset for Flat Pearl waypoints in the Equals area. 100 = 1 block
+             * Range: -100 - 100
+             */
+            "pearlFlatEqualsAreaYOffset": 0,
+            /*
+             * Vertical offset for Flat Pearl waypoints in the Slash area. 100 = 1 block
+             * Range: -100 - 100
+             */
+            "pearlFlatSlashAreaYOffset": 0,
+            /*
+             * Vertical offset for Flat Pearl waypoints in the Triangle area. 100 = 1 block
+             * Range: -100 - 100
+             */
+            "pearlFlatTriangleAreaYOffset": 0,
+            /*
+             * Vertical offset for Flat Pearl waypoints in the Square area. 100 = 1 block
+             * Range: -100 - 100
+             */
+            "pearlFlatSquareAreaYOffset": 0,
+            /*
+             * Vertical offset for Flat Pearl waypoints in the Shop area. 100 = 1 block
+             * Range: -100 - 100
+             */
+            "pearlFlatShopAreaYOffset": 0
+        },
+        // Show waypoints at supply locations
+        "supplyWaypoints": true,
+        // Customize rendering and helper behavior for Supply Waypoints
+        "supplyWaypointsConfig": {
+            /*
+             * Choose how the supply waypoint and interaction box are rendered
+             * Valid Values: SOLID, OUTLINE
+             */
+            "supplyWaypointRenderStyle": "SOLID",
+            /*
+             * Color used for the main supply marker
+             * [Color Format: RGBA]
+             */
+            "supplyWaypointColor": -1677659649,
+            /*
+             * Size of the main supply hitbox
+             * Range: 1 - 3
+             */
+            "supplyWaypointBoxSize": 1.0,
+            // Hide the vanilla supply crate model so only the waypoint is shown
+            "hideSupplyCrate": false,
+            // Hide the vanilla "CLICK TO PICK UP", "SUPPLIES" and "HOOK CLOSER" nametags above supplies
+            "hideSupplyNametags": true,
+            // Show the pickup interaction box
+            "supplyHitBox": true,
+            /*
+             * Color used for the interaction box
+             * [Color Format: RGBA]
+             */
+            "supplyInteractionBoxColor": 1510004735,
+            // Color the parts of the supply interaction box that are inside the player's vanilla interaction reach
+            "supplyInteractionBoxRange": true,
+            /*
+             * Color used for the parts of the interaction box inside vanilla reach
+             * [Color Format: RGBA]
+             */
+            "supplyInteractionBoxInRangeColor": -1778319487,
+            // Show the supply pull circle
+            "supplyPullCircle": true,
+            /*
+             * Color used for the pull circle
+             * [Color Format: RGBA]
+             */
+            "supplyPullCircleColor": 1610547200,
+            // Use a different color when your bobber is in range
+            "supplyPullCircleBobberRange": true,
+            /*
+             * Color used when your bobber is in range
+             * [Color Format: RGBA]
+             */
+            "supplyPullCircleActiveColor": -1772748971
+        },
+        // Show dynamic etherwarp target waypoints during Supplies based on your current pre spot
+        "etherwarpWaypoints": true,
+        // Customize Supplies etherwarp targets in the Kuudra Waypoints editor
+        "etherwarpWaypointsConfig": {
+            /*
+             * Choose how Supplies etherwarp waypoints are rendered. TOP draws a thin outline on the top face of the target block
+             * Valid Values: TOP, FULL_BLOCK, FILLED_OUTLINE, BLOCK_OUTLINE, SQUARE, CIRCLE
+             */
+            "etherwarpWaypointRenderStyle": "TOP",
+            /*
+             * Default color used by Supplies etherwarp waypoints when Dynamic Render is not selecting a target
+             * [Color Format: RGBA]
+             */
+            "etherwarpWaypointColor": -1275002881,
+            /*
+             * Adjust Supplies etherwarp waypoint size. Each step changes the size by 5% (-10 = 50%, 10 = 150%)
+             * Range: -10 - 10
+             */
+            "etherwarpWaypointSize": 0,
+            // Show the waypoint label above Supplies etherwarp waypoints
+            "etherwarpWaypointText": true,
+            /*
+             * Choose whether the Supplies etherwarp waypoint label is rendered above or below the waypoint
+             * Valid Values: ABOVE, BELOW
+             */
+            "etherwarpWaypointTextPosition": "BELOW",
+            /*
+             * Adjust the size of the waypoint label text
+             * Range: 0.02 - 0.12
+             */
+            "etherwarpWaypointTextScale": 0.06083702,
+            /*
+             * Color used by the waypoint label text
+             * [Color Format: RGBA]
+             */
+            "etherwarpWaypointTextColor": -2304,
+            // Use Crate Priority's current GO target to color matching etherwarp waypoints as active and the others as inactive
+            "etherwarpWaypointDynamicRender": true,
+            /*
+             * Color used for waypoints matching the current Crate Priority target
+             * [Color Format: RGBA]
+             */
+            "etherwarpWaypointDynamicActiveColor": -598343851,
+            /*
+             * Color used for etherwarp waypoints that do not match the current Crate Priority GO target
+             * [Color Format: RGBA]
+             */
+            "etherwarpWaypointDynamicInactiveColor": -1761651371,
+            // Render a tracer line to each visible Supplies etherwarp waypoint using the same color as Dynamic Render
+            "etherwarpWaypointTracer": false
+        },
+        // Show waypoints at crate pile locations
+        "pileWaypoints": true,
+        // Customize labels and colors for Pile Waypoints
+        "pileWaypointsConfig": {
+            // Show or hide pile name labels above waypoints
+            "pileWaypointNames": true,
+            /*
+             * Change the color of pile name labels
+             * [Color Format: RGBA]
+             */
+            "pileWaypointNameColor": -1,
+            /*
+             * Change the color of standard supply pile waypoints
+             * [Color Format: RGBA]
+             */
+            "normalPileColor": 889192447,
+            /*
+             * Change the color of no-pre supply pile waypoints
+             * [Color Format: RGBA]
+             */
+            "noPrePileColor": 838926224,
+            // Render the server supply placement area on the floor around each pile
+            "placeAreaHitbox": true,
+            // Render the supply placement area through blocks
+            "placeAreaHitboxThroughWalls": false,
+            /*
+             * Change the color of the supply placement area
+             * [Color Format: RGBA]
+             */
+            "placeAreaHitboxColor": -1279983787,
+            /*
+             * Change the color of the supply placement area while you are standing inside it
+             * [Color Format: RGBA]
+             */
+            "placeAreaHitboxActiveColor": -589483
+        },
+        /*
+         * Alerts you where to go after picking up your first supply
+         * Priority can be edited in crate_priority.json config
+         */
+        "cratePriority": true,
+        // Customize title color, duration, animation, and sound for Crate Priority
+        "cratePriorityConfig": {
+            /*
+             * Choose the text color used by the Crate Priority title widget
+             * Valid Values: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+             */
+            "cratePriorityColor": "GREEN",
+            /*
+             * How long the Crate Priority title stays on screen (seconds)
+             * Range: 1 - 10
+             */
+            "cratePriorityDurationSeconds": 6,
+            /*
+             * Choose the animation style for the Crate Priority title widget
+             * Valid Values: NONE, FADE, SLIDE
+             */
+            "cratePriorityAnimation": "FADE",
+            // Play a sound when a new Crate Priority action is shown
+            "cratePrioritySound": true
+        },
+        // Highlights giant hitboxes while you are picking up supplies and alerts you when a double pearl is needed
+        "supplyGiantHitboxAlert": true,
+        // Customize the title, style and nearby range for Supply Giant Hitbox Alert
+        "supplyGiantHitboxConfig": {
+            // Show the "Possible/Need Double Pearl" subtitle (and sound) while collecting inside a giant hitbox
+            "supplyGiantHitboxTitle": true,
+            /*
+             * Choose how the giant hitbox highlight is rendered
+             * Valid Values: SOLID, OUTLINE, BOTH
+             */
+            "supplyGiantHitboxStyle": "BOTH",
+            // Always show supply giant hitboxes within the range below, even when you are not inside one
+            "supplyGiantHitboxAlwaysNearby": false,
+            /*
+             * Max distance in blocks from you to a giant hitbox for it to always be shown
+             * Range: 1 - 5
+             */
+            "supplyGiantHitboxNearbyRange": 5
+        },
+        // Send a party chat message with your supply placement time and a dynamic rating
+        "supplyPlacementEfficiency": false,
+        // Send a custom message when recover a supply
+        "supplyRecoverMessage": true,
+        // Send a party chat message if you don't have a pre
+        "noPreAlert": true,
+        // Announce the position of the second supply in chat
+        "secondSupplyAlert": true
+    },
+    "Phase 2 - Build": {
+        // Display an overlay that tracks all freshs during the build
+        "freshTimers": false,
+        /*
+         * Choose the color used for the Fresh Times title
+         * Valid Values: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+         */
+        "freshTimesTitleColor": "AQUA",
+        // Display a build percent overlay on the screen
+        "buildProgressOverlay": false,
+        // Choose the build progress overlay style: 
+        "simpleBuildProgressOverlay": true,
+        // Show a countdown for when the build starts during the phase animation
+        "buildStartCountdownOverlay": true,
+        // Displays a countdown above players who freshed during build
+        "freshCountdown": true,
+        // Show Fire Veil Wand overlay and countdown
+        "fireVeilOverlay": false,
+        // Customize Fire Veil Wand render, countdown, and recast sound
+        "fireVeilOverlayConfig": {
+            /*
+             * Choose how the Fire Veil Wand radius is rendered
+             * Valid Values: DEFAULT, WALL, CIRCLE
+             */
+            "render": "CIRCLE",
+            /*
+             * Change the Fire Veil Overlay render color
+             * [Color Format: RGBA]
+             */
+            "renderColor": -922768896,
+            // Render the Fire Veil Overlay through blocks, walls, and entities
+            "renderThroughWalls": false,
+            // Show a widget counting down until Fire Veil Wand can be recast
+            "abilityCountdown": true,
+            // Play a loud pling when Fire Veil Wand is ready to recast
+            "soundWhenRecast": true
+        },
+        // Render some helpful holograms during the build phase
+        "buildHelper": true,
+        /*
+         * Change the opacity of the build helper holograms
+         * Range: 0 - 1
+         */
+        "buildWaypointsOpacity": 0.3,
+        // Render the block at the base of each build pile as soon as the 6/6 supplies are placed, before the build starts
+        "buildHelperOnSuppliesDone": true,
+        /*
+         * Color of the pile blocks shown after the 6/6 supplies. Uses Build Helper Opacity
+         * [Color Format: RGB]
+         */
+        "buildHelperSuppliesDoneColor": -5767168,
+        // Hide Kuudra's default pile text while IQ build overlay is active
+        "hideDefaultBuildPileText": true,
+        // Choose which pile text elements to hide
+        "hideDefaultBuildPileTextConfig": {
+            // Hide the PROGRESS: XX% text from pile armorstands
+            "progress": true,
+            // Hide the SNEAK + PUNCH text from pile armorstands
+            "sneakPunch": true,
+            // Hide the SUPPLY PILE text from pile armorstands
+            "supplyPile": false
+        },
+        // Enable this to highlight all teammates from the start of the run
+        "teamHighlight": true,
+        /*
+         * Change the color of the teammate highlight
+         * [Color Format: RGBA]
+         */
+        "teamHighlightColor": -784092387,
+        // Highlight teammates when they fresh for 10 seconds
+        "freshHighlightIndependent": true,
+        /*
+         * Color to use when highlighting freshers
+         * [Color Format: RGBA]
+         */
+        "freshHighlightColor": -16713985,
+        // Configure the Elle highlight feature
+        "elleHighlightConfig": {
+            // Draw a box around Elle during the build phase
+            "elleHighlight": true,
+            /*
+             * Change the color of the Elle highlight
+             * [Color Format: RGBA]
+             */
+            "elleHighlightColor": -1409330349,
+            /*
+             * Change the style of the Elle highlight
+             * Valid Values: SOLID, OUTLINE, BOTH
+             */
+            "elleHighlightStyle": "OUTLINE"
+        },
+        // Send a party message when you fresh
+        "freshMessage": true,
+        // Disable most of sounds during build for a cleaner audio experience
+        "cleanBallistaBuildSounds": false,
+        // Replace the default ballista build sound while in build phase
+        "replaceBallistaBuildSound": false
+    },
+    "Phase 3 - Stun": {
+        // Display an overlay showing the remaining time until the player is eaten by Kuudra in cannonball
+        "eatenTimer": true,
+        // Customize the Eaten Timer display and vanilla countdown visibility
+        "eatenTimerConfig": {
+            /*
+             * Choose what the Eaten Timer displays: timer in milliseconds, seconds, or ticks
+             * Valid Values: TIMER_MS, TIMER_SECONDS, TIMER_TICKS
+             */
+            "timerType": "TIMER_SECONDS",
+            /*
+             * Choose when the Eaten Timer appears: countdown start, countdown end, or blindness effect. Blindness effect is the most accurate, the other two can be a bit off
+             * Valid Values: COUNTDOWN_START, COUNTDOWN_END, BLINDNESS_EFFECT
+             */
+            "startMode": "BLINDNESS_EFFECT",
+            // Hide Kuudra's default 3/2/1 title/subtitle countdown while the Eaten Timer is active
+            "hideDefaultCountdown": false
+        },
+        // Show HP and percentage in the health widget
+        "kuudraHealthDisplay": true,
+        // Customize the Kuudra health widget
+        "kuudraHealthWidgetConfig": {
+            // Hide the title and show only Kuudra's health
+            "renderHealthOnly": true,
+            // [Color Format: RGBA]
+            "highPercentageColor": -11141291,
+            // [Color Format: RGBA]
+            "midPercentageColor": -171,
+            // [Color Format: RGBA]
+            "lowPercentageColor": -22016,
+            // [Color Format: RGBA]
+            "criticalPercentageColor": -43691
+        },
+        // Show Kuudra's real health inside the Magma Cube
+        "kuudraHealth": true,
+        // Customize the colors used for each Kuudra health range
+        "kuudraHealthColorConfig": {
+            // [Color Format: RGBA]
+            "high": -11141291,
+            // [Color Format: RGBA]
+            "mid": -171,
+            // [Color Format: RGBA]
+            "low": -22016,
+            // [Color Format: RGBA]
+            "critical": -43691
+        },
+        // Show waypoints for stun positions
+        "stunWaypoints": true,
+        /*
+         * Change the color of stun waypoints
+         * [Color Format: RGBA]
+         */
+        "stunWaypointColor": -939461121,
+        /*
+         * Choose how stun waypoints are drawn (outline, filled, or both)
+         * Valid Values: SOLID, OUTLINE, BOTH
+         */
+        "stunWaypointStyle": "OUTLINE",
+        /*
+         * Choose which stun location marker to display
+         * Valid Values: RIGHT_POD, LEFT_POD, BACK_POD
+         */
+        "stunWaypointBlock": "LEFT_POD",
+        // Render DPS phase waypoints to help positioning during Phase 3
+        "dpsWaypoint": true,
+        // Customize DPS waypoints in the Kuudra Waypoints editor
+        "dpsWaypointConfig": {
+            /*
+             * Color used by DPS phase waypoints
+             * [Color Format: RGBA]
+             */
+            "dpsWaypointColor": -939458561,
+            // Show labels above DPS waypoints
+            "dpsWaypointShowText": false,
+            /*
+             * Adjust the label size for DPS waypoints
+             * Range: 0.02 - 0.16
+             */
+            "dpsWaypointTextSize": 0.05
+        },
+        // Render the etherwarp target used to skip during Phase 3
+        "skipWaypoint": true,
+        // Customize SKIP waypoints in the Kuudra Waypoints editor
+        "skipWaypointConfig": {
+            /*
+             * Color used by SKIP etherwarp waypoints
+             * [Color Format: RGBA]
+             */
+            "skipWaypointColor": -939458561,
+            // Show labels above SKIP waypoints
+            "skipWaypointShowText": false,
+            /*
+             * Adjust the label size for SKIP waypoints
+             * Range: 0.02 - 0.16
+             */
+            "skipWaypointTextSize": 0.05,
+            // Render a tracer line to the SKIP waypoint
+            "skipWaypointTracer": false,
+            /*
+             * Color used by the SKIP waypoint tracer line
+             * [Color Format: RGBA]
+             */
+            "skipWaypointTracerColor": -1275002881
+        },
+        // Configure Kuudra's hitbox overlay during the run
+        "kuudraHitbox": {
+            /*
+             * Change the hitbox color for better visibility
+             * [Color Format: RGBA]
+             */
+            "kuudraHitboxColor": -402718206,
+            /*
+             * Choose how the hitbox is drawn (outline, filled, or both)
+             * Valid Values: SOLID, OUTLINE, BOTH
+             */
+            "kuudraHitboxStyle": "OUTLINE"
+        },
+        // Prevent buying perks that provide no benefit for your run
+        "blockUselessPerks": true,
+        // Blocks items with the Pickobulus ability outside Eaten and Stun
+        "blockPickobulus": true
+    },
+    "Phase 4 - Boss Fight": {
+        // Show an alert when any teammate deals Rend damage
+        "rendDamageAlert": false,
+        /*
+         * INDIVIDUAL: credit each pull to the player who pulled it (Warning: may be inaccurate)
+         * SOMEONE: show every pull as "Someone"
+         * Valid Values: INDIVIDUAL, SOMEONE
+         */
+        "rendDamageTracking": "INDIVIDUAL",
+        // Show an alert indicating which side Kuudra will spawn on
+        "kuudraDirectionAlert": true,
+        // Announce your Ice Spray usage time in party chat during the boss phase
+        "iceSprayAlert": false,
+        // Track Bonemerang backbone timing with a HUD percent bar and Rend alert
+        "backboneAlert": false,
+        // Play a sound when the Backbone Alert is active
+        "backboneAlertSound": true,
+        /*
+         * Adjust Backbone timing in ticks. (0 = recommended, negative = slow, positive = fast)
+         * Range: -10 - 10
+         */
+        "backboneAdvanceTicks": 0,
+        // Show an alert when you enter a tentacle's danger zone
+        "dangerZoneAlert": false,
+        // Show your distance from Kuudra inside the Magma Cube
+        "kuudraDistanceDisplay": false,
+        // Configure the green distance range and Throw Bone alert
+        "kuudraDistanceConfig": {
+            // Show a small "Throw Bone" title when your Kuudra distance is in the green range
+            "throwBoneAlert": true,
+            /*
+             * Minimum horizontal distance from Kuudra that counts as green
+             * Range: 0 - 30
+             */
+            "greenMinDistance": 12.0,
+            /*
+             * Maximum horizontal distance from Kuudra that counts as green
+             * Range: 0 - 30
+             */
+            "greenMaxDistance": 14.0
+        },
+        // Render the area of effect of the ichor pools on the ground
+        "ichorPoolArea": true,
+        // Hide Kuudra's default damage title (e.g. ☠ 240M/240M❤)
+        "hideDamageTitle": true
+    }
+}

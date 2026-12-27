@@ -1,0 +1,216 @@
+{
+    "version": 7,
+    "overlay": {
+        "enabled": true,
+        "showImmediately": false,
+        "position": {
+            "x": null,
+            "y": null
+        },
+        "scale": 1.0,
+        "alignmentOverride": null,
+        "statsType": "PER_LOBBY",
+        "scathaPercentage": {
+            "decimalPlaces": 2,
+            "cycle": {
+                "amountDuration": 3,
+                "percentageDuration": 2
+            },
+            "alternativePosition": false
+        },
+        "backgroundOpacity": 0.35,
+        "iconsEnabled": true,
+        "elementStates": {
+            "headerShown": true,
+            "petDropCountersShown": true,
+            "wormStatsShown": true,
+            "wormsPerHourShown": false,
+            "scathaKillsSinceLastPetDropShown": true,
+            "blockBransCounterShown": false,
+            "bestiaryRankShown": false,
+            "wormSpawnCooldownTimerShown": false,
+            "tunnelVisionStatusTextShown": true,
+            "timeSinceWormSpawnShown": false,
+            "lobbyTimeShown": false,
+            "coordinatesShown": true,
+            "profileStatsShown": false,
+            "realTimeClockShown": false
+        }
+    },
+    "alerts": {
+        "mode": "normal",
+        "customMode": {
+            "submode": null
+        },
+        "title": {
+            "scale": 1.0,
+            "position": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "alignmentOverride": null
+        },
+        "alertTypes": {
+            "bedrockWallAlert": {
+                "enabled": true,
+                "triggerDistance": 15
+            },
+            "crawlingAlert": {
+                "enabled": true,
+                "triggerDelayTicks": 40,
+                "triggerIntervalTicks": 60
+            },
+            "obstacleAlert": {
+                "enabled": false
+            },
+            "oldLobbyAlert": {
+                "enabled": false,
+                "triggerDay": 12,
+                "triggerMode": "ALWAYS"
+            },
+            "wormSpawnCooldownEndAlert": {
+                "enabled": false
+            },
+            "wormPreSpawnAlert": {
+                "enabled": true
+            },
+            "wormSpawnAlert": {
+                "enabled": true
+            },
+            "scathaSpawnAlert": {
+                "enabled": true
+            },
+            "scathaCoordsAlert": {
+                "enabled": true
+            },
+            "scathaPetDropAlert": {
+                "enabled": true
+            },
+            "highHeatAlert": {
+                "enabled": true,
+                "triggerValue": 99
+            },
+            "pickaxeAbilityReadyAlert": {
+                "enabled": true
+            },
+            "goblinSpawnAlert": {
+                "enabled": true
+            },
+            "jerrySpawnAlert": {
+                "enabled": true
+            },
+            "antiSleepAlert": {
+                "enabled": false,
+                "intervalMinutes": {}
+            }
+        }
+    },
+    "petDrop": {
+        "itemPopup": {
+            "enabled": true,
+            "animationTicks": 40,
+            "useAlternativeRotationAnimationCurve": false
+        },
+        "firework": {
+            "enabled": true
+        },
+        "automaticScreenshot": false
+    },
+    "achievements": {
+        "playAlerts": true,
+        "playRepeatAlerts": true,
+        "pins": {
+            "visibility": "COPY_MAIN_OVERLAY",
+            "overlayPositionX": null,
+            "overlayPositionY": null,
+            "overlayScale": 1.0,
+            "textCycle": {
+                "nameSeconds": 2,
+                "descriptionSeconds": 3
+            }
+        },
+        "listFilter": "ALL",
+        "listPreOpenCategories": false,
+        "listShowBonusAchievements": false,
+        "listShowRepeatCounts": true
+    },
+    "sounds": {
+        "volume": 1.0,
+        "muteCrystalHollowsSounds": {
+            "enabled": false,
+            "keepDragonLairSounds": false
+        }
+    },
+    "unlockables": {
+        "scappaModeEnabled": false,
+        "overlayIconGooglyEyesEnabled": false
+    },
+    "worms": {
+        "showLifetimeLeft": true,
+        "revertRegularWormTexture": false,
+        "regularWormPlayerHeadProfile": {},
+        "scathaPlayerHeadProfile": {},
+        "seasonalWormTexturesEnabled": true
+    },
+    "lootSharing": {
+        "partyChatScathaCoordsAction": null,
+        "partyChatScathaCoordsWaypointEnabled": true
+    },
+    "waypoints": {
+        "scale": 1.0,
+        "removeReachedMarkedLocation": true
+    },
+    "miscellaneous": {
+        "showScathaProMenuButtons": true,
+        "automaticUpdateCheck": false,
+        "automaticBackups": true,
+        "fullBackupsLimit": 5,
+        "chatPrefixType": "ICON_BRACKETS",
+        "chatCopyButtonMode": null,
+        "hideWormSpawnMessage": false,
+        "hideUncoveredChestMessage": false,
+        "compactLockpickMessagesEnabled": false,
+        "wormSpawnTimerMessage": false,
+        "dryStreakMessage": true,
+        "dailyStreakMessages": true,
+        "valueUpdatedMessagesEnabled": true,
+        "rotationAngles": {
+            "enabled": false,
+            "decimalPlaces": 2,
+            "yawOnly": false,
+            "minimalYaw": false
+        },
+        "alternativeCrosshairLayoutEnabled": false,
+        "alternativeSensitivity": 0.0,
+        "rotationLock": {
+            "iconOffset": {
+                "x": 0,
+                "y": 0
+            }
+        },
+        "dropMessageExtension": {
+            "emphasizeScathaText": null,
+            "stats": {
+                "addMagicFind": null
+            }
+        },
+        "scathaDropsSlotMachine": {
+            "enabled": false,
+            "animationDurationTicks": {},
+            "scaleMultiplier": 1.0,
+            "scathaPetChance": 0.2,
+            "prioritizeNearWin": false,
+            "applyRandomOffset": false
+        },
+        "aprilFoolsFakeDropEnabled": true
+    },
+    "accessibility": {
+        "dateFormat": "SYSTEM",
+        "timeFormat": "SYSTEM",
+        "useHighContrastColors": false
+    },
+    "dev": {
+        "devMode": false,
+        "seasonOverride": null
+    }
+}

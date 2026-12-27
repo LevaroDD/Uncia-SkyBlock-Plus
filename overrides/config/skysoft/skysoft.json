@@ -1,0 +1,3784 @@
+{
+  "configMigrationVersion": 27,
+  "keybindNumbering": "SDL",
+  "about": {},
+  "ravengard": {
+    "rarityHighlight": {
+      "isEnabled": false,
+      "settings": {
+        "type": "SQUARE"
+      },
+      "details": {
+        "opacity": 40
+      }
+    },
+    "showCrownValues": false,
+    "showItemComparison": false,
+    "showWeaponDps": false,
+    "markOpenedLootBags": false
+  },
+  "gui": {
+    "positionEditor": {
+      "tabListPosition": {
+        "x": 0,
+        "y": 9,
+        "scale": 1.0,
+        "centerX": true,
+        "centerY": false
+      },
+      "titlePosition": {
+        "x": 0,
+        "y": -82,
+        "scale": 1.0,
+        "centerX": true,
+        "centerY": true
+      },
+      "scoreboardPosition": {
+        "x": 0,
+        "y": 0,
+        "scale": 1.0,
+        "centerX": true,
+        "centerY": true
+      },
+      "isScoreboardPositionCustomized": false,
+      "keybind": 0,
+      "details": {
+        "doesTooltipFollowMouse": false
+      }
+    },
+    "playerHud": {
+      "selectedItemName": {
+        "enabled": false,
+        "settings": {
+          "alwaysVisible": false
+        },
+        "details": {
+          "background": false,
+          "roundedCorners": false,
+          "backgroundOpacity": 63
+        },
+        "position": {
+          "x": 0,
+          "y": -47,
+          "scale": 1.0,
+          "centerX": true,
+          "centerY": false
+        }
+      },
+      "actionBar": {
+        "background": false,
+        "settings": {
+          "customPosition": true
+        },
+        "details": {
+          "roundedCorners": false,
+          "backgroundOpacity": 63
+        },
+        "position": {
+          "x": 4,
+          "y": -61,
+          "scale": 1.0,
+          "centerX": true,
+          "centerY": false,
+          "horizontalAnchor": "CENTER",
+          "verticalAnchor": "END"
+        }
+      },
+      "skillExpDisplay": {
+        "enabled": false,
+        "settings": {
+          "format": "NUMBERS"
+        },
+        "details": {
+          "showSkillIcon": false
+        },
+        "position": {
+          "x": 0,
+          "y": -76,
+          "scale": 1.0,
+          "centerX": true,
+          "centerY": false
+        }
+      },
+      "inventoryHud": {
+        "enabled": false,
+        "settings": {
+          "showInScreens": false,
+          "inventory": true,
+          "armor": true,
+          "equipment": true
+        },
+        "details": {
+          "background": true,
+          "backgroundColor": "0:176:16:16:16",
+          "outline": true,
+          "outlineColor": "0:192:80:80:80",
+          "slotBackgrounds": true,
+          "slotBackgroundColor": "0:208:30:30:36",
+          "roundedCorners": true,
+          "itemCountShadow": true,
+          "itemCountColor": "0:255:255:255:255"
+        },
+        "position": {
+          "x": 0,
+          "y": -4,
+          "scale": 1.0,
+          "centerX": true,
+          "centerY": false
+        },
+        "inventoryPosition": {
+          "x": 0,
+          "y": -30,
+          "scale": 1.0,
+          "centerX": true,
+          "centerY": false
+        },
+        "armorPosition": {
+          "x": -98,
+          "y": -8,
+          "scale": 1.0,
+          "centerX": true,
+          "centerY": false
+        },
+        "equipmentPosition": {
+          "x": 98,
+          "y": -8,
+          "scale": 1.0,
+          "centerX": true,
+          "centerY": false
+        }
+      },
+      "customBars": {
+        "enabled": false,
+        "settings": {
+          "displays": {
+            "health": "CUSTOM",
+            "mana": "CUSTOM",
+            "vitality": "CUSTOM",
+            "experience": "CUSTOM",
+            "defense": "CUSTOM",
+            "speed": true,
+            "air": "CUSTOM"
+          },
+          "numbers": {
+            "health": true,
+            "mana": true,
+            "vitality": true,
+            "experience": true
+          }
+        },
+        "details": {
+          "icons": "LEFT",
+          "textOutline": true,
+          "textOutlineColor": "0:255:0:0:0",
+          "health": {
+            "barColor": "0:255:255:85:85",
+            "overflowColor": "0:255:255:180:43",
+            "iconColor": "0:255:255:85:85",
+            "showIcon": true,
+            "backgroundColor": "0:192:16:16:16",
+            "textColor": "0:255:255:85:85"
+          },
+          "mana": {
+            "barColor": "0:255:85:255:255",
+            "overflowColor": "0:255:170:0:255",
+            "iconColor": "0:255:85:255:255",
+            "showIcon": true,
+            "backgroundColor": "0:192:16:16:16",
+            "textColor": "0:255:85:255:255"
+          },
+          "vitality": {
+            "barColor": "0:255:170:0:0",
+            "overflowColor": "0:255:170:0:0",
+            "iconColor": "0:255:170:0:0",
+            "showIcon": true,
+            "backgroundColor": "0:192:16:16:16",
+            "textColor": "0:255:170:0:0"
+          },
+          "experience": {
+            "barColor": "0:255:128:255:32",
+            "showIcon": true,
+            "backgroundColor": "0:192:16:16:16",
+            "textColor": "0:255:128:255:32"
+          },
+          "defense": {
+            "iconColor": "0:255:85:255:85",
+            "showIcon": true,
+            "backgroundColor": "0:192:16:16:16",
+            "textColor": "0:255:255:255:255"
+          },
+          "speed": {
+            "iconColor": "0:255:255:255:255",
+            "showIcon": true,
+            "backgroundColor": "0:192:16:16:16",
+            "textColor": "0:255:255:255:255"
+          },
+          "air": {
+            "iconColor": "0:255:255:255:255",
+            "showIcon": true,
+            "backgroundColor": "0:192:16:16:16",
+            "textColor": "0:255:255:255:255"
+          }
+        },
+        "healthPosition": {
+          "x": -46,
+          "y": -35,
+          "scale": 1.0,
+          "centerX": true,
+          "centerY": false
+        },
+        "manaPosition": {
+          "x": 47,
+          "y": -35,
+          "scale": 1.0,
+          "centerX": true,
+          "centerY": false
+        },
+        "vitalityPosition": {
+          "x": -64,
+          "y": -24,
+          "scale": 1.0,
+          "centerX": true,
+          "centerY": false
+        },
+        "experiencePosition": {
+          "x": 29,
+          "y": -24,
+          "scale": 1.0,
+          "centerX": true,
+          "centerY": false
+        },
+        "defensePosition": {
+          "x": 117,
+          "y": -34,
+          "scale": 1.0,
+          "centerX": true,
+          "centerY": false
+        },
+        "speedPosition": {
+          "x": 117,
+          "y": -23,
+          "scale": 1.0,
+          "centerX": true,
+          "centerY": false
+        },
+        "airPosition": {
+          "x": 117,
+          "y": -12,
+          "scale": 1.0,
+          "centerX": true,
+          "centerY": false
+        },
+        "vanillaHealthPosition": {
+          "x": -50,
+          "y": -30,
+          "scale": 1.0,
+          "centerX": true,
+          "centerY": false
+        },
+        "vanillaExperiencePosition": {
+          "x": 0,
+          "y": -24,
+          "scale": 1.0,
+          "centerX": true,
+          "centerY": false
+        },
+        "vanillaAirPosition": {
+          "x": 51,
+          "y": -40,
+          "scale": 1.0,
+          "centerX": true,
+          "centerY": false
+        },
+        "healthDimensions": {
+          "widthOffset": 0,
+          "heightOffset": 0
+        },
+        "manaDimensions": {
+          "widthOffset": 0,
+          "heightOffset": 0
+        },
+        "vitalityDimensions": {
+          "widthOffset": 0,
+          "heightOffset": 0
+        },
+        "experienceDimensions": {
+          "widthOffset": 0,
+          "heightOffset": 0
+        },
+        "healthTextPosition": {
+          "x": 0,
+          "y": 0,
+          "scale": 1.0,
+          "centerX": false,
+          "centerY": false
+        },
+        "manaTextPosition": {
+          "x": 0,
+          "y": 0,
+          "scale": 1.0,
+          "centerX": false,
+          "centerY": false
+        },
+        "vitalityTextPosition": {
+          "x": 0,
+          "y": 0,
+          "scale": 1.0,
+          "centerX": false,
+          "centerY": false
+        },
+        "experienceTextPosition": {
+          "x": 0,
+          "y": 0,
+          "scale": 1.0,
+          "centerX": false,
+          "centerY": false
+        }
+      },
+      "isSkyBlockLevelBarEnabled": false
+    },
+    "information": {
+      "partyDisplay": {
+        "enabled": false,
+        "settings": {
+          "lootshareDisplay": true
+        },
+        "details": {
+          "alignment": "LEFT",
+          "background": false
+        },
+        "position": {
+          "x": 8,
+          "y": 8,
+          "scale": 1.0,
+          "centerX": false,
+          "centerY": false
+        }
+      },
+      "dayDisplay": {
+        "enabled": false,
+        "settings": {
+          "islands": [
+            "PRIVATE_ISLAND",
+            "THE_END",
+            "KUUDRA",
+            "DWARVEN_MINES",
+            "GLACITE_TUNNELS",
+            "DUNGEON_HUB",
+            "DUNGEONS",
+            "HUB",
+            "THE_FARMING_ISLANDS",
+            "CRYSTAL_HOLLOWS",
+            "THE_PARK",
+            "DEEP_CAVERNS",
+            "GOLD_MINE",
+            "GARDEN",
+            "SPIDERS_DEN",
+            "JERRYS_WORKSHOP",
+            "THE_RIFT",
+            "GLACITE_MINESHAFTS",
+            "CRIMSON_ISLE",
+            "BACKWATER_BAYOU",
+            "GALATEA",
+            "TORRHUS_CANYON",
+            "SAFARI",
+            "LOTUS_ATOLL"
+          ]
+        },
+        "details": {
+          "background": false,
+          "color": "0:255:255:255:255"
+        },
+        "position": {
+          "x": 8,
+          "y": 8,
+          "scale": 1.0,
+          "centerX": false,
+          "centerY": false
+        }
+      },
+      "spotifyDisplay": {
+        "enabled": false,
+        "settings": {
+          "clientId": "11026e5a99a44e7a82a8734f76971fe1",
+          "autoHide": false,
+          "autoHideDelaySeconds": 5,
+          "playbackControls": true,
+          "playPauseKey": 0,
+          "previousKey": 0,
+          "nextKey": 0
+        },
+        "details": {
+          "albumArtwork": true,
+          "lyricsMode": "FADE",
+          "lyricLineCount": 3,
+          "roundedCorners": true
+        },
+        "position": {
+          "x": -8,
+          "y": 8,
+          "scale": 1.0,
+          "centerX": false,
+          "centerY": false
+        }
+      },
+      "realTimeDisplay": {
+        "enabled": false,
+        "settings": {
+          "format": "TWENTY_FOUR_HOUR"
+        },
+        "details": {
+          "labelStyle": "VALUES_ONLY",
+          "background": false,
+          "color": "0:255:255:255:255"
+        },
+        "position": {
+          "x": 8,
+          "y": 70,
+          "scale": 1.0,
+          "centerX": false,
+          "centerY": false
+        }
+      },
+      "serverInfoDisplay": {
+        "enabled": false,
+        "settings": {
+          "metrics": [
+            "FPS",
+            "TPS",
+            "PING"
+          ]
+        },
+        "details": {
+          "style": "SIMPLE",
+          "layout": "VERTICAL",
+          "labelStyle": "TEXT",
+          "background": false,
+          "fpsColor": "0:255:255:255:255",
+          "tpsColor": "0:255:255:255:255",
+          "pingColor": "0:255:255:255:255"
+        },
+        "position": {
+          "x": 8,
+          "y": 30,
+          "scale": 1.0,
+          "centerX": false,
+          "centerY": false
+        },
+        "splitFpsPosition": {
+          "x": 8,
+          "y": 30,
+          "scale": 1.0,
+          "centerX": false,
+          "centerY": false
+        },
+        "splitTpsPosition": {
+          "x": 8,
+          "y": 43,
+          "scale": 1.0,
+          "centerX": false,
+          "centerY": false
+        },
+        "splitPingPosition": {
+          "x": 8,
+          "y": 56,
+          "scale": 1.0,
+          "centerX": false,
+          "centerY": false
+        }
+      }
+    },
+    "betterTab": {
+      "isEnabled": true,
+      "settings": {
+        "isServerAddressHidden": true,
+        "isStoreBannerHidden": true,
+        "isSecondPlayerColumnHidden": true,
+        "arePlayerHeadsShown": true
+      },
+      "details": {
+        "frames": true,
+        "frameColor": "0:79:108:106:113",
+        "columnPanels": true,
+        "columnPanelColor": "0:37:80:80:80",
+        "columnPadding": 2,
+        "backgroundColor": "0:176:16:16:16"
+      },
+      "position": {
+        "x": 0,
+        "y": 7,
+        "scale": 1.0,
+        "centerX": true,
+        "centerY": false
+      }
+    },
+    "vanillaUi": {
+      "isVanillaRecipeBookHidden": true,
+      "isInventoryCraftingHidden": false,
+      "areShortbowCooldownsHidden": true,
+      "areVanillaStatusEffectsHidden": true,
+      "crosshairVisibility": "FIRST_PERSON",
+      "areAbsorptionHeartsMerged": true,
+      "isHeartBobbingDisabled": true,
+      "hideSillyButtons": {
+        "enabled": false,
+        "settings": {
+          "buttons": [
+            "MINECRAFT_REALMS",
+            "ACCESSIBILITY_SETTINGS",
+            "CHANGE_LANGUAGE",
+            "FRIENDS",
+            "PLAYER_REPORTING",
+            "GIVE_FEEDBACK",
+            "REPORT_BUGS",
+            "SERVER_LINKS",
+            "ADVANCEMENTS",
+            "STATISTICS"
+          ]
+        },
+        "details": {
+          "fullWidthModsButton": true
+        }
+      }
+    },
+    "areTitlesRenderedInFront": false
+  },
+  "items": {
+    "itemList": {
+      "enabled": false,
+      "settings": {
+        "itemScale": 1.0,
+        "columns": 9,
+        "rows": 0,
+        "showVanilla": false,
+        "visibilityKey": 86,
+        "isTabSearchEnabled": true,
+        "isRightClickClearEnabled": true,
+        "infoKey": 12,
+        "recipesKey": 21,
+        "usesKey": 24
+      },
+      "sources": {
+        "searchPosition": {
+          "x": -4,
+          "y": -4,
+          "scale": 1.0,
+          "centerX": false,
+          "centerY": false
+        },
+        "searchWidth": 162,
+        "useRomanNumerals": false,
+        "showItemBackgrounds": true,
+        "isSettingsButtonHidden": false,
+        "bazaarGraphMode": "PRICE_HISTORY",
+        "bazaarGraphWindow": "ONE_HOUR",
+        "showBazaarBuyData": true,
+        "showBazaarSellData": true,
+        "showBazaarPlayerData": true
+      },
+      "favorites": []
+    },
+    "craftingHelper": {
+      "enabled": false,
+      "settings": {
+        "maximumLines": 16,
+        "hideWhenEmpty": true,
+        "copyAmount": true
+      },
+      "details": {
+        "showTitle": true,
+        "showItemIcons": true,
+        "showBackground": false
+      },
+      "targets": {},
+      "position": {
+        "x": 8,
+        "y": 210,
+        "scale": 1.0,
+        "centerX": false,
+        "centerY": false
+      }
+    },
+    "bazaar": {
+      "enabled": false,
+      "settings": {
+        "maxOrders": 8,
+        "estimateFills": true,
+        "sounds": [
+          "FILLED",
+          "PARTIAL",
+          "OUTBID_UNDERCUT"
+        ],
+        "onlyMyOrders": false
+      },
+      "details": {
+        "isOnlyInMenus": false,
+        "hideWhenEmpty": false,
+        "showBackground": false,
+        "flippingInfo": false,
+        "visualIndicators": true
+      },
+      "position": {
+        "x": 8,
+        "y": 70,
+        "scale": 1.0,
+        "centerX": false,
+        "centerY": false
+      }
+    },
+    "priceTooltips": {
+      "enabled": false,
+      "settings": {
+        "requireKey": false,
+        "hotkey": 225,
+        "priceLines": [
+          "BAZAAR_BUY_ORDER",
+          "BAZAAR_SELL_ORDER",
+          "LOWEST_BIN"
+        ],
+        "bazaarWording": "ORDERS",
+        "stackTotalKey": 225
+      },
+      "details": {
+        "boldText": true,
+        "labelColor": "0:255:255:255:85",
+        "priceColor": "0:255:255:170:0"
+      }
+    }
+  },
+  "world": {
+    "waypoints": {
+      "enabled": false,
+      "settings": {
+        "editorKey": 0,
+        "feetKey": 0,
+        "crosshairKey": 0,
+        "followKey": 0,
+        "nextKey": 0,
+        "previousKey": 0,
+        "stopKey": 0
+      },
+      "details": {
+        "showRouteControls": true,
+        "showPlacementControls": false,
+        "showPlacementPreview": true,
+        "blockHighlight": {
+          "color": "0:204:43:177:251"
+        },
+        "upcomingPoints": 2,
+        "renderDistance": 512,
+        "showNames": true,
+        "showDistance": false,
+        "labelBackground": false
+      },
+      "editorX": -1,
+      "editorY": -1
+    },
+    "heldItem": {
+      "enabled": false,
+      "settings": {
+        "ignoresMiningEffects": false
+      },
+      "global": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "scale": 1.0,
+        "swingSpeed": 1.0,
+        "swingStyle": "VANILLA",
+        "rotationX": 0.0,
+        "rotationY": 0.0,
+        "rotationZ": 0.0
+      },
+      "itemTransforms": {},
+      "globalTextureMode": "PACK",
+      "itemTextureModes": {},
+      "editorX": -1,
+      "editorY": -1
+    },
+    "zoom": {
+      "enabled": false,
+      "settings": {
+        "key": 6,
+        "activation": "HOLD",
+        "zoomAmount": 4,
+        "scrollToAdjust": true,
+        "rememberAdjustment": false,
+        "relativeSensitivity": true
+      },
+      "details": {
+        "hideHand": false,
+        "smoothTransition": true,
+        "transitionMillis": 175
+      }
+    },
+    "blockOverlay": {
+      "enabled": true,
+      "settings": {
+        "isConditionActivationReversed": false,
+        "combinations": []
+      },
+      "details": {
+        "color": "0:204:96:0:251"
+      }
+    },
+    "skyColor": {
+      "enabled": false,
+      "details": {
+        "color": "0:255:120:167:255",
+        "horizonColor": "0:255:120:167:255",
+        "voidColor": "0:255:0:0:0"
+      }
+    },
+    "droppedItemScaling": {
+      "isEnabled": false,
+      "settings": {
+        "commonSize": 100,
+        "uncommonSize": 100,
+        "rareSize": 100,
+        "epicSize": 100,
+        "legendarySize": 100,
+        "mythicSize": 100,
+        "divineSize": 100,
+        "specialSize": 100,
+        "verySpecialSize": 100
+      }
+    },
+    "hideDeadEntities": false,
+    "keepTerrainLoaded": {
+      "enabled": false,
+      "settings": {
+        "islands": [
+          "THE_END",
+          "DWARVEN_MINES",
+          "GLACITE_TUNNELS",
+          "DUNGEON_HUB",
+          "HUB",
+          "THE_FARMING_ISLANDS",
+          "CRYSTAL_HOLLOWS",
+          "THE_PARK",
+          "DEEP_CAVERNS",
+          "GOLD_MINE",
+          "GARDEN",
+          "SPIDERS_DEN",
+          "JERRYS_WORKSHOP",
+          "THE_RIFT",
+          "CRIMSON_ISLE",
+          "BACKWATER_BAYOU",
+          "GALATEA",
+          "TORRHUS_CANYON",
+          "SAFARI",
+          "LOTUS_ATOLL"
+        ]
+      }
+    },
+    "keepSkyBlockResourcePack": false
+  },
+  "loot": {
+    "profitTrackers": {
+      "custom": {
+        "trackers": []
+      },
+      "farming": {
+        "enabled": false,
+        "settings": {
+          "priceSource": "INSTANT_SELL",
+          "pauseAfter": true,
+          "pauseAfterSeconds": 60,
+          "maximumItems": 8
+        },
+        "details": {
+          "showItemIcons": true,
+          "quantityPosition": "RIGHT",
+          "highlightChanges": true,
+          "summaryLines": [
+            "COINS",
+            "KERNEL_PROFIT",
+            "QUEST_COSTS",
+            "TOTAL_PROFIT",
+            "PROFIT_PER_HOUR",
+            "ACTIONS",
+            "UPTIME"
+          ],
+          "showBackground": false
+        },
+        "position": {
+          "x": 8,
+          "y": 150,
+          "scale": 1.0,
+          "centerX": false,
+          "centerY": false
+        }
+      },
+      "fishing": {
+        "enabled": false,
+        "settings": {
+          "priceSource": "INSTANT_SELL",
+          "pauseAfter": true,
+          "pauseAfterSeconds": 60,
+          "maximumItems": 8
+        },
+        "details": {
+          "showItemIcons": true,
+          "quantityPosition": "RIGHT",
+          "highlightChanges": true,
+          "summaryLines": [
+            "TOTAL_PROFIT",
+            "PROFIT_PER_HOUR",
+            "UPTIME"
+          ],
+          "showBackground": false
+        },
+        "position": {
+          "x": 8,
+          "y": 150,
+          "scale": 1.0,
+          "centerX": false,
+          "centerY": false
+        }
+      },
+      "foraging": {
+        "enabled": false,
+        "settings": {
+          "priceSource": "INSTANT_SELL",
+          "pauseAfter": true,
+          "pauseAfterSeconds": 60,
+          "maximumItems": 8
+        },
+        "details": {
+          "showItemIcons": true,
+          "quantityPosition": "RIGHT",
+          "highlightChanges": true,
+          "summaryLines": [
+            "TOTAL_PROFIT",
+            "PROFIT_PER_HOUR",
+            "UPTIME"
+          ],
+          "showBackground": false
+        },
+        "position": {
+          "x": 8,
+          "y": 150,
+          "scale": 1.0,
+          "centerX": false,
+          "centerY": false
+        }
+      },
+      "mining": {
+        "enabled": false,
+        "settings": {
+          "priceSource": "INSTANT_SELL",
+          "pauseAfter": true,
+          "pauseAfterSeconds": 60,
+          "maximumItems": 8
+        },
+        "details": {
+          "showItemIcons": true,
+          "quantityPosition": "RIGHT",
+          "highlightChanges": true,
+          "summaryLines": [
+            "TOTAL_PROFIT",
+            "PROFIT_PER_HOUR",
+            "UPTIME"
+          ],
+          "showBackground": false
+        },
+        "position": {
+          "x": 8,
+          "y": 150,
+          "scale": 1.0,
+          "centerX": false,
+          "centerY": false
+        }
+      },
+      "mythologicalRitual": {
+        "enabled": false,
+        "settings": {
+          "priceSource": "INSTANT_SELL",
+          "pauseAfter": true,
+          "pauseAfterSeconds": 60,
+          "maximumItems": 8
+        },
+        "details": {
+          "showItemIcons": true,
+          "quantityPosition": "RIGHT",
+          "highlightChanges": true,
+          "summaryLines": [
+            "TOTAL_PROFIT",
+            "PROFIT_PER_HOUR",
+            "ACTIONS",
+            "UPTIME"
+          ],
+          "showBackground": false
+        },
+        "position": {
+          "x": 8,
+          "y": 150,
+          "scale": 1.0,
+          "centerX": false,
+          "centerY": false
+        }
+      },
+      "zombie": {
+        "enabled": false,
+        "settings": {
+          "priceSource": "INSTANT_SELL",
+          "pauseAfter": true,
+          "pauseAfterSeconds": 60,
+          "maximumItems": 8
+        },
+        "details": {
+          "showItemIcons": true,
+          "quantityPosition": "RIGHT",
+          "highlightChanges": true,
+          "summaryLines": [
+            "COINS",
+            "QUEST_COSTS",
+            "TOTAL_PROFIT",
+            "PROFIT_PER_HOUR",
+            "ACTIONS",
+            "AVERAGE_KILL_TIME",
+            "PERSONAL_BEST",
+            "UPTIME"
+          ],
+          "showBackground": false
+        },
+        "position": {
+          "x": 8,
+          "y": 150,
+          "scale": 1.0,
+          "centerX": false,
+          "centerY": false
+        }
+      },
+      "spider": {
+        "enabled": false,
+        "settings": {
+          "priceSource": "INSTANT_SELL",
+          "pauseAfter": true,
+          "pauseAfterSeconds": 60,
+          "maximumItems": 8
+        },
+        "details": {
+          "showItemIcons": true,
+          "quantityPosition": "RIGHT",
+          "highlightChanges": true,
+          "summaryLines": [
+            "COINS",
+            "QUEST_COSTS",
+            "TOTAL_PROFIT",
+            "PROFIT_PER_HOUR",
+            "ACTIONS",
+            "AVERAGE_KILL_TIME",
+            "PERSONAL_BEST",
+            "UPTIME"
+          ],
+          "showBackground": false
+        },
+        "position": {
+          "x": 8,
+          "y": 150,
+          "scale": 1.0,
+          "centerX": false,
+          "centerY": false
+        }
+      },
+      "wolf": {
+        "enabled": false,
+        "settings": {
+          "priceSource": "INSTANT_SELL",
+          "pauseAfter": true,
+          "pauseAfterSeconds": 60,
+          "maximumItems": 8
+        },
+        "details": {
+          "showItemIcons": true,
+          "quantityPosition": "RIGHT",
+          "highlightChanges": true,
+          "summaryLines": [
+            "COINS",
+            "QUEST_COSTS",
+            "TOTAL_PROFIT",
+            "PROFIT_PER_HOUR",
+            "ACTIONS",
+            "AVERAGE_KILL_TIME",
+            "PERSONAL_BEST",
+            "UPTIME"
+          ],
+          "showBackground": false
+        },
+        "position": {
+          "x": 8,
+          "y": 150,
+          "scale": 1.0,
+          "centerX": false,
+          "centerY": false
+        }
+      },
+      "enderman": {
+        "enabled": false,
+        "settings": {
+          "priceSource": "INSTANT_SELL",
+          "pauseAfter": true,
+          "pauseAfterSeconds": 60,
+          "maximumItems": 8
+        },
+        "details": {
+          "showItemIcons": true,
+          "quantityPosition": "RIGHT",
+          "highlightChanges": true,
+          "summaryLines": [
+            "COINS",
+            "QUEST_COSTS",
+            "TOTAL_PROFIT",
+            "PROFIT_PER_HOUR",
+            "ACTIONS",
+            "AVERAGE_KILL_TIME",
+            "PERSONAL_BEST",
+            "UPTIME"
+          ],
+          "showBackground": false
+        },
+        "position": {
+          "x": 8,
+          "y": 150,
+          "scale": 1.0,
+          "centerX": false,
+          "centerY": false
+        }
+      },
+      "blaze": {
+        "enabled": false,
+        "settings": {
+          "priceSource": "INSTANT_SELL",
+          "pauseAfter": true,
+          "pauseAfterSeconds": 60,
+          "maximumItems": 8
+        },
+        "details": {
+          "showItemIcons": true,
+          "quantityPosition": "RIGHT",
+          "highlightChanges": true,
+          "summaryLines": [
+            "COINS",
+            "QUEST_COSTS",
+            "TOTAL_PROFIT",
+            "PROFIT_PER_HOUR",
+            "ACTIONS",
+            "AVERAGE_KILL_TIME",
+            "PERSONAL_BEST",
+            "UPTIME"
+          ],
+          "showBackground": false
+        },
+        "position": {
+          "x": 8,
+          "y": 150,
+          "scale": 1.0,
+          "centerX": false,
+          "centerY": false
+        }
+      },
+      "vampire": {
+        "enabled": false,
+        "settings": {
+          "priceSource": "INSTANT_SELL",
+          "pauseAfter": true,
+          "pauseAfterSeconds": 60,
+          "maximumItems": 8
+        },
+        "details": {
+          "showItemIcons": true,
+          "quantityPosition": "RIGHT",
+          "highlightChanges": true,
+          "summaryLines": [
+            "COINS",
+            "QUEST_COSTS",
+            "TOTAL_PROFIT",
+            "PROFIT_PER_HOUR",
+            "ACTIONS",
+            "AVERAGE_KILL_TIME",
+            "PERSONAL_BEST",
+            "UPTIME"
+          ],
+          "showBackground": false
+        },
+        "position": {
+          "x": 8,
+          "y": 150,
+          "scale": 1.0,
+          "centerX": false,
+          "centerY": false
+        }
+      }
+    },
+    "itemChangeLog": {
+      "enabled": false,
+      "settings": {
+        "invertDirection": false,
+        "displaySeconds": 8,
+        "maximumLines": 5
+      },
+      "details": {
+        "alignment": "LEFT",
+        "gainColor": "0:255:85:255:85",
+        "lossColor": "0:255:255:85:85"
+      },
+      "position": {
+        "x": 8,
+        "y": 110,
+        "scale": 1.0,
+        "centerX": false,
+        "centerY": false
+      },
+      "fixedHorizontalAnchor": false
+    },
+    "rareDropTitles": {
+      "enabled": false,
+      "settings": {
+        "minimumValue": "2,000,000"
+      }
+    },
+    "rareLootSharing": {
+      "enabled": false,
+      "settings": {
+        "channels": [
+          "PARTY"
+        ],
+        "rareLootValue": "1,000,000"
+      }
+    }
+  },
+  "events": {
+    "diana": {
+      "particleQuality": {
+        "maximumParticlesPerTick": 50,
+        "automaticMigrationAttemptsRemaining": 0
+      },
+      "showPartyMessages": false,
+      "burrowHelper": {
+        "enabled": false,
+        "settings": {
+          "crosshairLine": true,
+          "clickCounter": true,
+          "clickCounterPosition": "RIGHT"
+        },
+        "details": {
+          "boldText": true,
+          "hideGuessArrows": false,
+          "beaconBeam": false,
+          "startBeamColor": "0:255:85:255:85",
+          "mobBeamColor": "0:255:255:85:85",
+          "treasureBeamColor": "0:255:255:170:0",
+          "guessBeamColor": "0:255:255:255:255",
+          "burrowBoxColorMode": "DEFAULT",
+          "burrowBoxColor": "0:230:170:85:255",
+          "labelFormat": "CAPS",
+          "showDistance": false,
+          "distanceBold": true,
+          "distancePosition": "RIGHT",
+          "hideDistanceWithin": true,
+          "distanceHideRadius": 25,
+          "distanceFormat": "DECIMAL_METERS",
+          "distanceColor": "0:255:255:255:255",
+          "startTextColor": "0:255:85:255:85",
+          "mobTextColor": "0:255:255:85:85",
+          "treasureTextColor": "0:255:255:170:0",
+          "guessTextColor": "0:255:255:255:255"
+        }
+      },
+      "quickWarps": {
+        "enabled": false,
+        "settings": {
+          "warps": [
+            "HUB",
+            "CASTLE",
+            "DARK_AUCTION",
+            "MUSEUM",
+            "STONKS"
+          ],
+          "warpKey": 0,
+          "minWarpSavings": 10
+        }
+      },
+      "rareMobSharing": {
+        "enabled": false,
+        "settings": {
+          "shareMobs": true,
+          "ownMobAlerts": true,
+          "sharedRareMobs": [
+            "MINOS_INQUISITOR",
+            "KING_MINOS"
+          ],
+          "receivedRareMobs": [
+            "MINOS_INQUISITOR",
+            "KING_MINOS"
+          ]
+        }
+      },
+      "lootshare": {
+        "enabled": false,
+        "settings": {
+          "shareSecuredMessage": true,
+          "partyCheckmarks": true
+        },
+        "details": {
+          "lootshareRadius": true,
+          "lootshareMissingColor": "0:230:255:85:85",
+          "lootshareReadyColor": "0:230:85:255:255"
+        }
+      },
+      "partyCommands": {
+        "enabled": false,
+        "settings": {
+          "commands": [
+            "CHIMERA",
+            "INQUISITOR_LOOTSHARE",
+            "INQUISITOR",
+            "KING_MINOS",
+            "KING_MINOS_LOOTSHARE",
+            "BURROWS",
+            "RELICS",
+            "CHIMERA_LOOTSHARE",
+            "MANTI_CORE",
+            "MANTI_CORE_LOOTSHARE",
+            "FATEFUL_STINGER",
+            "FATEFUL_STINGER_LOOTSHARE",
+            "SHIMMERING_WOOL",
+            "SHIMMERING_WOOL_LOOTSHARE",
+            "BRAIN_FOOD",
+            "BRAIN_FOOD_LOOTSHARE",
+            "KING_SHARDS",
+            "SPHINX_SHARDS",
+            "MINOTAUR_SHARDS",
+            "CRETAN_SHARDS",
+            "MYTHOS_FRAGMENTS",
+            "CRETAN_URNS",
+            "HILT_OF_REVELATIONS",
+            "DAEDALUS_STICKS",
+            "GRIFFIN_FEATHERS",
+            "COINS",
+            "MOBS",
+            "MAGIC_FIND",
+            "PLAYTIME",
+            "PROFITS",
+            "STATS",
+            "TOTAL_STATS",
+            "SESSION_STATS",
+            "SINCE"
+          ]
+        }
+      },
+      "lobbyCompromised": {
+        "enabled": false,
+        "settings": {
+          "strangerLimit": 10,
+          "alerts": [
+            "TITLE_ALERT"
+          ]
+        }
+      },
+      "sphinxHelper": {
+        "enabled": false
+      }
+    },
+    "isMinisterInCalendarShown": false
+  },
+  "inventory": {
+    "equipment": {
+      "inventoryEquipment": {
+        "enabled": false,
+        "settings": {
+          "clickAction": "STATS",
+          "riftClickAction": "STATS"
+        }
+      },
+      "wardrobeKeybinds": {
+        "enabled": false,
+        "settings": {
+          "allowUnequipping": true,
+          "slot1": 30,
+          "slot2": 31,
+          "slot3": 32,
+          "slot4": 33,
+          "slot5": 34,
+          "slot6": 35,
+          "slot7": 36,
+          "slot8": 37,
+          "slot9": 38
+        },
+        "details": {
+          "showKeybinds": true
+        }
+      },
+      "equipmentKeybinds": {
+        "enabled": false,
+        "settings": {
+          "allowUnequipping": true,
+          "slot1": 30,
+          "slot2": 31,
+          "slot3": 32,
+          "slot4": 33,
+          "slot5": 34,
+          "slot6": 35,
+          "slot7": 36,
+          "slot8": 37,
+          "slot9": 38
+        },
+        "details": {
+          "showKeybinds": true
+        }
+      },
+      "loadoutKeybinds": {
+        "enabled": false,
+        "settings": {
+          "slot10": 0,
+          "slot11": 0,
+          "slot12": 0,
+          "slot1": 30,
+          "slot2": 31,
+          "slot3": 32,
+          "slot4": 33,
+          "slot5": 34,
+          "slot6": 35,
+          "slot7": 36,
+          "slot8": 37,
+          "slot9": 38
+        },
+        "details": {
+          "showKeybinds": true
+        }
+      }
+    },
+    "controls": {
+      "inventoryButtons": {
+        "enabled": false,
+        "settings": {
+          "clickType": "MOUSE_DOWN"
+        },
+        "details": {
+          "tooltipDelay": 600
+        },
+        "buttons": [
+          {
+            "x": 2,
+            "y": 2,
+            "playerInvOnly": false,
+            "anchorRight": true,
+            "anchorBottom": false,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": 2,
+            "y": 22,
+            "playerInvOnly": false,
+            "anchorRight": true,
+            "anchorBottom": false,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": 2,
+            "y": 42,
+            "playerInvOnly": false,
+            "anchorRight": true,
+            "anchorBottom": false,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": 2,
+            "y": 62,
+            "playerInvOnly": false,
+            "anchorRight": true,
+            "anchorBottom": false,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": 2,
+            "y": -84,
+            "playerInvOnly": false,
+            "anchorRight": true,
+            "anchorBottom": true,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": 2,
+            "y": -64,
+            "playerInvOnly": false,
+            "anchorRight": true,
+            "anchorBottom": true,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": 2,
+            "y": -44,
+            "playerInvOnly": false,
+            "anchorRight": true,
+            "anchorBottom": true,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": 2,
+            "y": -24,
+            "playerInvOnly": false,
+            "anchorRight": true,
+            "anchorBottom": true,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": 4,
+            "y": -19,
+            "playerInvOnly": false,
+            "anchorRight": false,
+            "anchorBottom": false,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": 25,
+            "y": -19,
+            "playerInvOnly": false,
+            "anchorRight": false,
+            "anchorBottom": false,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": 46,
+            "y": -19,
+            "playerInvOnly": false,
+            "anchorRight": false,
+            "anchorBottom": false,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": 67,
+            "y": -19,
+            "playerInvOnly": false,
+            "anchorRight": false,
+            "anchorBottom": false,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": 88,
+            "y": -19,
+            "playerInvOnly": false,
+            "anchorRight": false,
+            "anchorBottom": false,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": 109,
+            "y": -19,
+            "playerInvOnly": false,
+            "anchorRight": false,
+            "anchorBottom": false,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": 130,
+            "y": -19,
+            "playerInvOnly": false,
+            "anchorRight": false,
+            "anchorBottom": false,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": 151,
+            "y": -19,
+            "playerInvOnly": false,
+            "anchorRight": false,
+            "anchorBottom": false,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": -19,
+            "y": 2,
+            "playerInvOnly": false,
+            "anchorRight": false,
+            "anchorBottom": false,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": -19,
+            "y": 22,
+            "playerInvOnly": false,
+            "anchorRight": false,
+            "anchorBottom": false,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": -19,
+            "y": 42,
+            "playerInvOnly": false,
+            "anchorRight": false,
+            "anchorBottom": false,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": -19,
+            "y": 62,
+            "playerInvOnly": false,
+            "anchorRight": false,
+            "anchorBottom": false,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": -19,
+            "y": -84,
+            "playerInvOnly": false,
+            "anchorRight": false,
+            "anchorBottom": true,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": -19,
+            "y": -64,
+            "playerInvOnly": false,
+            "anchorRight": false,
+            "anchorBottom": true,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": -19,
+            "y": -44,
+            "playerInvOnly": false,
+            "anchorRight": false,
+            "anchorBottom": true,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": -19,
+            "y": -24,
+            "playerInvOnly": false,
+            "anchorRight": false,
+            "anchorBottom": true,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": 4,
+            "y": 2,
+            "playerInvOnly": false,
+            "anchorRight": false,
+            "anchorBottom": true,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": 25,
+            "y": 2,
+            "playerInvOnly": false,
+            "anchorRight": false,
+            "anchorBottom": true,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": 46,
+            "y": 2,
+            "playerInvOnly": false,
+            "anchorRight": false,
+            "anchorBottom": true,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": 67,
+            "y": 2,
+            "playerInvOnly": false,
+            "anchorRight": false,
+            "anchorBottom": true,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": 88,
+            "y": 2,
+            "playerInvOnly": false,
+            "anchorRight": false,
+            "anchorBottom": true,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": 109,
+            "y": 2,
+            "playerInvOnly": false,
+            "anchorRight": false,
+            "anchorBottom": true,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": 130,
+            "y": 2,
+            "playerInvOnly": false,
+            "anchorRight": false,
+            "anchorBottom": true,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          },
+          {
+            "x": 151,
+            "y": 2,
+            "playerInvOnly": false,
+            "anchorRight": false,
+            "anchorBottom": true,
+            "backgroundIndex": 0,
+            "command": "",
+            "requiredKey": 0,
+            "scale": 1.0,
+            "isUserCreated": false
+          }
+        ],
+        "activePreset": 0,
+        "presets": [
+          {
+            "name": "Preset 1",
+            "buttons": [
+              {
+                "x": 2,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": true,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 2,
+                "y": 22,
+                "playerInvOnly": false,
+                "anchorRight": true,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 2,
+                "y": 42,
+                "playerInvOnly": false,
+                "anchorRight": true,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 2,
+                "y": 62,
+                "playerInvOnly": false,
+                "anchorRight": true,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 2,
+                "y": -84,
+                "playerInvOnly": false,
+                "anchorRight": true,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 2,
+                "y": -64,
+                "playerInvOnly": false,
+                "anchorRight": true,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 2,
+                "y": -44,
+                "playerInvOnly": false,
+                "anchorRight": true,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 2,
+                "y": -24,
+                "playerInvOnly": false,
+                "anchorRight": true,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 4,
+                "y": -19,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 25,
+                "y": -19,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 46,
+                "y": -19,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 67,
+                "y": -19,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 88,
+                "y": -19,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 109,
+                "y": -19,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 130,
+                "y": -19,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 151,
+                "y": -19,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": -19,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": -19,
+                "y": 22,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": -19,
+                "y": 42,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": -19,
+                "y": 62,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": -19,
+                "y": -84,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": -19,
+                "y": -64,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": -19,
+                "y": -44,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": -19,
+                "y": -24,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 4,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 25,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 46,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 67,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 88,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 109,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 130,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 151,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              }
+            ]
+          },
+          {
+            "name": "Preset 2",
+            "buttons": [
+              {
+                "x": 2,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": true,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 2,
+                "y": 22,
+                "playerInvOnly": false,
+                "anchorRight": true,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 2,
+                "y": 42,
+                "playerInvOnly": false,
+                "anchorRight": true,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 2,
+                "y": 62,
+                "playerInvOnly": false,
+                "anchorRight": true,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 2,
+                "y": -84,
+                "playerInvOnly": false,
+                "anchorRight": true,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 2,
+                "y": -64,
+                "playerInvOnly": false,
+                "anchorRight": true,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 2,
+                "y": -44,
+                "playerInvOnly": false,
+                "anchorRight": true,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 2,
+                "y": -24,
+                "playerInvOnly": false,
+                "anchorRight": true,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 4,
+                "y": -19,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 25,
+                "y": -19,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 46,
+                "y": -19,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 67,
+                "y": -19,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 88,
+                "y": -19,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 109,
+                "y": -19,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 130,
+                "y": -19,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 151,
+                "y": -19,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": -19,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": -19,
+                "y": 22,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": -19,
+                "y": 42,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": -19,
+                "y": 62,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": -19,
+                "y": -84,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": -19,
+                "y": -64,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": -19,
+                "y": -44,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": -19,
+                "y": -24,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 4,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 25,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 46,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 67,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 88,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 109,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 130,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 151,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              }
+            ]
+          },
+          {
+            "name": "Preset 3",
+            "buttons": [
+              {
+                "x": 2,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": true,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 2,
+                "y": 22,
+                "playerInvOnly": false,
+                "anchorRight": true,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 2,
+                "y": 42,
+                "playerInvOnly": false,
+                "anchorRight": true,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 2,
+                "y": 62,
+                "playerInvOnly": false,
+                "anchorRight": true,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 2,
+                "y": -84,
+                "playerInvOnly": false,
+                "anchorRight": true,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 2,
+                "y": -64,
+                "playerInvOnly": false,
+                "anchorRight": true,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 2,
+                "y": -44,
+                "playerInvOnly": false,
+                "anchorRight": true,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 2,
+                "y": -24,
+                "playerInvOnly": false,
+                "anchorRight": true,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 4,
+                "y": -19,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 25,
+                "y": -19,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 46,
+                "y": -19,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 67,
+                "y": -19,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 88,
+                "y": -19,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 109,
+                "y": -19,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 130,
+                "y": -19,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 151,
+                "y": -19,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": -19,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": -19,
+                "y": 22,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": -19,
+                "y": 42,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": -19,
+                "y": 62,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": false,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": -19,
+                "y": -84,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": -19,
+                "y": -64,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": -19,
+                "y": -44,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": -19,
+                "y": -24,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 4,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 25,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 46,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 67,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 88,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 109,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 130,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              },
+              {
+                "x": 151,
+                "y": 2,
+                "playerInvOnly": false,
+                "anchorRight": false,
+                "anchorBottom": true,
+                "backgroundIndex": 0,
+                "command": "",
+                "requiredKey": 0,
+                "scale": 1.0,
+                "isUserCreated": false
+              }
+            ]
+          }
+        ]
+      },
+      "slotBindings": {
+        "enabled": false,
+        "settings": {
+          "bindingKey": 5
+        },
+        "details": {
+          "showHighlights": true,
+          "highlightColor": "0:255:48:128:255",
+          "highlightStyle": "FILL",
+          "showShiftHoverHighlight": true
+        }
+      },
+      "smoothSwapping": {
+        "enabled": false,
+        "settings": {
+          "animationSpeed": 125
+        },
+        "details": {
+          "animationCurve": "EASE_IN_OUT"
+        }
+      },
+      "cursorPositionPreservation": {
+        "enabled": false,
+        "settings": {
+          "durationSeconds": 1
+        }
+      },
+      "inputMath": false
+    },
+    "protection": {
+      "slotLocking": {
+        "enabled": false,
+        "settings": {
+          "lockKey": 15
+        },
+        "details": {
+          "lockIconOpacity": 50
+        }
+      },
+      "protectItem": {
+        "enabled": false,
+        "settings": {
+          "protectKey": 0,
+          "allowDungeonUltimates": true,
+          "hideProtectedItemDropMessages": false
+        },
+        "details": {
+          "showProtectedItemStar": true,
+          "protectedItemStarColor": "0:255:255:213:79",
+          "protectedItemStarScale": 1.0,
+          "protectedItemStarOpacity": 100
+        }
+      },
+      "fullInventory": {
+        "enabled": false,
+        "settings": {
+          "emptySlots": 0
+        },
+        "details": {
+          "playSound": true
+        }
+      }
+    },
+    "appearance": {
+      "rarityHighlight": {
+        "isEnabled": false,
+        "settings": {
+          "type": "SQUARE"
+        },
+        "details": {
+          "opacity": 40
+        }
+      },
+      "headDisplaySize": {
+        "enabled": false,
+        "details": {
+          "size": 100
+        }
+      },
+      "inventoryScreen": {
+        "separateInventoryGuiScale": false,
+        "separateTooltipGuiScale": false,
+        "settings": {
+          "inventoryGuiScale": 0,
+          "isInventoryGuiScaleStorageOnly": false,
+          "tooltipGuiScale": 0
+        }
+      }
+    },
+    "tooltips": {
+      "tooltipScroll": {
+        "enabled": true,
+        "settings": {
+          "enableScrollWheel": true,
+          "isEnabledInChat": false,
+          "interfaceScrollTooltipKey": 225,
+          "enableWASD": false,
+          "mouseScrollingSpeed": 10,
+          "keyboardScrollingSpeed": 5,
+          "moveUpKey": 75,
+          "moveDownKey": 78,
+          "horizontalMovementKey": 0,
+          "resetTooltipKey": 0
+        },
+        "details": {
+          "startOnTop": false,
+          "resetPositionWhenNotHovered": true,
+          "useLeftShift": true,
+          "invertHorizontalMovement": false,
+          "invertVerticalMovement": false,
+          "scrollSmoothness": 25
+        }
+      },
+      "isTooltipBackgroundSolid": false,
+      "maxEnchantChroma": {
+        "enabled": false,
+        "settings": {
+          "includeUltimateEnchantments": false
+        }
+      }
+    }
+  },
+  "storageFeatures": {
+    "storageOverlay": {
+      "enabled": true,
+      "settings": {
+        "mode": "MODERN",
+        "autoOpenPrevious": true,
+        "miniMenu": true,
+        "scrollSpeed": 18
+      },
+      "details": {
+        "theme": "DARK",
+        "dimBackground": true,
+        "columns": 3,
+        "height": 234,
+        "pageSpacing": 8
+      }
+    },
+    "storagePreviews": {
+      "enabled": false,
+      "settings": {
+        "gridScale": 1.0,
+        "cakeBags": true,
+        "personalDeletors": true,
+        "personalCompactors": true,
+        "backpacks": true,
+        "enderChests": true
+      }
+    },
+    "sackDisplay": {
+      "enabled": false,
+      "settings": {
+        "priceSource": "INSTANT_SELL",
+        "maximumItems": 15
+      },
+      "details": {
+        "showItemIcons": true,
+        "showBackground": true
+      },
+      "position": {
+        "x": 8,
+        "y": 70,
+        "scale": 1.0,
+        "centerX": false,
+        "centerY": false
+      }
+    },
+    "sackHud": {
+      "enabled": false,
+      "settings": {
+        "maximumItems": 8,
+        "isOnlyInMenus": false,
+        "hideWhenEmpty": false
+      },
+      "details": {
+        "showTitle": true,
+        "showItemNames": true,
+        "showItemIcons": true,
+        "showBackground": false,
+        "highlightChanges": true
+      },
+      "trackedItems": [],
+      "position": {
+        "x": 8,
+        "y": 110,
+        "scale": 1.0,
+        "centerX": false,
+        "centerY": false
+      }
+    },
+    "hideSacksMessages": false
+  },
+  "combat": {
+    "healingPool": {
+      "enabled": false,
+      "settings": {
+        "showText": true
+      },
+      "details": {
+        "color": "0:255:85:255:255",
+        "text": "Heal!"
+      }
+    },
+    "cocoonDisplay": {
+      "enabled": false,
+      "settings": {
+        "onlySlayerTargets": false,
+        "showTimerPrefix": true
+      }
+    },
+    "betterShurikens": {
+      "enabled": false,
+      "settings": {
+        "reminderMobs": [
+          "KING_MINOS",
+          "MINOS_INQUISITOR",
+          "MINOS_CHAMPION",
+          "SPHINX",
+          "MANTICORE",
+          "REVENANT_HORRORS",
+          "TARANTULA_BROODFATHERS",
+          "SVEN_PACKMASTER",
+          "VOIDGLOOM_SERAPH",
+          "INFERNO_DEMONLORD",
+          "RIFTSTALKER_BLOODFIEND",
+          "TITANOBOA",
+          "FROG_PRINCE",
+          "NESSIE",
+          "GIANT_ISOPOD",
+          "GRIM_REAPER",
+          "YETI",
+          "GREAT_WHITE_SHARK",
+          "THE_LOCH_EMPEROR",
+          "REINDRAKE",
+          "PLHLEGBLAST",
+          "THUNDER",
+          "WIKI_TIKI",
+          "LORD_JAWBUS",
+          "RAGNAROK"
+        ]
+      }
+    },
+    "bestiaryHelper": {
+      "enabled": false,
+      "details": {
+        "targetText": "",
+        "highlightColor": "0:255:85:255:85",
+        "textColor": "0:255:85:255:85"
+      },
+      "selectedMobs": [],
+      "position": {
+        "x": 8,
+        "y": 70,
+        "scale": 1.0,
+        "centerX": false,
+        "centerY": false
+      }
+    }
+  },
+  "slayer": {
+    "targetHighlighting": {
+      "enabled": false,
+      "settings": {
+        "highlightBosses": true,
+        "highlightMinibosses": true,
+        "targetLine": true
+      },
+      "details": {
+        "highlightColor": "0:255:255:85:85",
+        "targetLineColor": "0:255:255:255:255"
+      }
+    },
+    "alerts": {
+      "bossAlerts": {
+        "enabled": false,
+        "settings": {
+          "showSpawnAlert": true,
+          "playSpawnSound": true,
+          "showCocoonAlert": true,
+          "playCocoonSound": true
+        },
+        "details": {
+          "titleColor": "0:255:255:255:255"
+        }
+      },
+      "minibossAlert": false
+    },
+    "timeToKill": {
+      "enabled": false,
+      "settings": {
+        "showSpawnTime": false,
+        "showTotalTime": false,
+        "sharePersonalBests": true
+      }
+    },
+    "blazeAttunementHighlights": false
+  },
+  "chat": {
+    "smoothChat": {
+      "animateMessages": false,
+      "animateChatOpen": false,
+      "settings": {
+        "messageAnimationDuration": 150,
+        "chatOpenAnimationDuration": 170
+      },
+      "details": {
+        "hideMessageIndicator": true
+      }
+    },
+    "chatPeek": {
+      "enabled": false,
+      "settings": {
+        "key": 29
+      }
+    },
+    "history": {
+      "isLongerHistoryEnabled": false,
+      "isHistoryRetained": false,
+      "settings": {
+        "messageLimit": 100
+      }
+    },
+    "compacting": {
+      "enabled": true,
+      "settings": {
+        "durationSeconds": 60,
+        "noBlankLines": false
+      }
+    },
+    "notify": {
+      "enabled": false,
+      "settings": {
+        "isOwnMessagesIgnored": true,
+        "words": []
+      }
+    },
+    "playerBadges": {
+      "enabled": false
+    },
+    "tabs": {
+      "enabled": false,
+      "settings": {
+        "position": "ABOVE",
+        "channels": [
+          "ALL",
+          "GUILD",
+          "DM",
+          "PARTY"
+        ]
+      }
+    },
+    "timestamps": {
+      "enabled": false,
+      "settings": {
+        "format": "TWENTY_FOUR_HOUR"
+      }
+    },
+    "copyChat": {
+      "enabled": true,
+      "settings": {
+        "key": 20
+      }
+    }
+  },
+  "farming": {
+    "pests": {
+      "highlightPests": false,
+      "pestHelper": {
+        "enabled": false,
+        "settings": {
+          "sharedKeybind": false,
+          "sharedKey": 0,
+          "unlockAndLock": false,
+          "warpKey": 0,
+          "unlockOnWarp": false,
+          "savePosition": true,
+          "returnKey": 0,
+          "lockOnReturn": false
+        }
+      },
+      "pestSpawnCooldownWarning": {
+        "enabled": false,
+        "settings": {
+          "warningSeconds": 2
+        },
+        "details": {
+          "readyText": "Pests can spawn again!",
+          "earlyText": "Pests can spawn soon!"
+        }
+      }
+    },
+    "mouseLock": {
+      "settings": {
+        "showDisplay": false,
+        "hideMessage": false
+      },
+      "details": {
+        "background": false,
+        "color": "0:255:255:255:255"
+      },
+      "position": {
+        "x": 8,
+        "y": 92,
+        "scale": 1.0,
+        "centerX": false,
+        "centerY": false
+      }
+    },
+    "noCropRotation": {
+      "enabled": false,
+      "settings": {
+        "location": "ONLY_IN_GARDEN"
+      }
+    }
+  },
+  "mining": {
+    "abilityCooldown": {
+      "enabled": false,
+      "settings": {
+        "orientation": "VERTICAL",
+        "readyText": "RIGHT",
+        "locations": [
+          {
+            "conditions": [
+              {
+                "kind": "ISLAND",
+                "value": "GOLD_MINE",
+                "displayName": "On Island: Gold Mine"
+              }
+            ]
+          },
+          {
+            "conditions": [
+              {
+                "kind": "ISLAND",
+                "value": "DEEP_CAVERNS",
+                "displayName": "On Island: Deep Caverns"
+              }
+            ]
+          },
+          {
+            "conditions": [
+              {
+                "kind": "ISLAND",
+                "value": "DWARVEN_MINES",
+                "displayName": "On Island: Dwarven Mines"
+              }
+            ]
+          },
+          {
+            "conditions": [
+              {
+                "kind": "ISLAND",
+                "value": "CRYSTAL_HOLLOWS",
+                "displayName": "On Island: Crystal Hollows"
+              }
+            ]
+          },
+          {
+            "conditions": [
+              {
+                "kind": "ISLAND",
+                "value": "GLACITE_TUNNELS",
+                "displayName": "On Island: Glacite Tunnels"
+              }
+            ]
+          },
+          {
+            "conditions": [
+              {
+                "kind": "ISLAND",
+                "value": "GLACITE_MINESHAFTS",
+                "displayName": "On Island: Glacite Mineshafts"
+              }
+            ]
+          }
+        ]
+      },
+      "details": {
+        "readyColor": "0:255:85:255:85",
+        "emptyColor": "0:255:255:85:85"
+      },
+      "position": {
+        "x": 40,
+        "y": 0,
+        "scale": 1.0,
+        "centerX": true,
+        "centerY": true
+      }
+    }
+  },
+  "foraging": {
+    "honeyhiveHelper": {
+      "enabled": false,
+      "settings": {
+        "display": false,
+        "showOutsideTorrhus": false,
+        "maximumLines": 12,
+        "readyWaypoints": true,
+        "readySound": true
+      },
+      "details": {
+        "background": true
+      },
+      "position": {
+        "x": 8,
+        "y": 180,
+        "scale": 1.0,
+        "centerX": false,
+        "centerY": false
+      }
+    },
+    "highlightFloorDrops": false,
+    "queenAntWarning": {
+      "enabled": false,
+      "details": {
+        "crosshairLine": true
+      }
+    },
+    "throwingAxeHelper": {
+      "enabled": false,
+      "settings": {
+        "highlightThrownLogs": false,
+        "highlightOverlappingLogs": true
+      },
+      "details": {
+        "highlightColor": "0:204:85:255:85",
+        "possibleColor": "0:204:255:255:85",
+        "thrownLogColor": "0:204:43:177:251"
+      }
+    },
+    "hideAxeParticles": false
+  },
+  "hunting": {
+    "lotumHelper": {
+      "enabled": false,
+      "settings": {
+        "highlightLotums": false
+      }
+    },
+    "lassoDisplay": {
+      "enabled": false,
+      "settings": {
+        "reelSound": true
+      },
+      "details": {
+        "background": false
+      },
+      "position": {
+        "x": 0,
+        "y": 40,
+        "scale": 1.0,
+        "centerX": true,
+        "centerY": true
+      }
+    }
+  },
+  "safari": {
+    "highlightCritters": false,
+    "capsuleHelper": {
+      "enabled": false,
+      "details": {
+        "crosshairLine": false
+      }
+    },
+    "honeybugHelper": {
+      "enabled": false,
+      "details": {
+        "crosshairLine": true
+      }
+    }
+  },
+  "fishing": {
+    "catchMessages": {
+      "enabled": true,
+      "settings": {
+        "doubleHookPosition": "BEFORE"
+      },
+      "details": {
+        "catchGradientStart": "0:255:232:232:232",
+        "catchGradientEnd": "0:255:255:255:255",
+        "catchTextBold": false,
+        "seaCreatureColor": "0:255:255:85:85",
+        "seaCreatureBold": false,
+        "hotspotColor": "0:255:255:85:255",
+        "hotspotBold": false,
+        "doubleHookColor": "0:255:255:255:85",
+        "doubleHookBold": true
+      }
+    },
+    "hotspotRadar": {
+      "enabled": false,
+      "details": {
+        "crosshairLine": true
+      }
+    },
+    "hotspotSharing": {
+      "shareHotspots": false,
+      "settings": {
+        "sharedHotspots": [
+          "FISHING_SPEED",
+          "SEA_CREATURE_CHANCE",
+          "DOUBLE_HOOK_CHANCE",
+          "TROPHY_FISH_CHANCE",
+          "TREASURE_CHANCE"
+        ],
+        "receivedHotspots": [
+          "FISHING_SPEED",
+          "SEA_CREATURE_CHANCE",
+          "DOUBLE_HOOK_CHANCE",
+          "TROPHY_FISH_CHANCE",
+          "TREASURE_CHANCE"
+        ],
+        "showSharedWaypoints": true
+      },
+      "details": {
+        "boldText": true,
+        "labelFormat": "CAPS",
+        "crosshairLine": true
+      }
+    }
+  },
+  "enchanting": {
+    "isExperimentationTableHelperEnabled": false
+  },
+  "pets": {
+    "petDisplay": {
+      "display": {
+        "general": {
+          "enabled": false,
+          "settings": {
+            "background": false,
+            "hideInMenus": false,
+            "horizontalAnchor": "CENTER",
+            "visualizeAnchor": false
+          },
+          "position": {
+            "x": 0,
+            "y": 19,
+            "scale": 1.0,
+            "centerX": false,
+            "centerY": false
+          }
+        },
+        "visual": {
+          "equippedPet": {
+            "icon": {
+              "enabled": true,
+              "skinAnimation": true,
+              "skinAnimationSpeed": 1.0,
+              "scale": 1.5,
+              "rotation": {
+                "staticRotation": {
+                  "xRotation": 0.0,
+                  "yRotation": 0.0,
+                  "zRotation": 0.0
+                },
+                "spinRotation": {
+                  "speedX": 0.0,
+                  "speedY": 0.0,
+                  "speedZ": 0.0
+                }
+              }
+            },
+            "rarityBackground": {
+              "enabled": true,
+              "customization": {
+                "padding": 1.5,
+                "commonColor": "0:255:255:255:255",
+                "uncommonColor": "0:255:85:255:85",
+                "rareColor": "0:255:85:85:255",
+                "epicColor": "0:255:170:0:170",
+                "legendaryColor": "0:255:255:170:0",
+                "mythicColor": "0:255:255:85:255"
+              },
+              "borderRing": {
+                "enabled": true,
+                "progress": {
+                  "filledColor": "0:255:0:255:255",
+                  "unfilledColor": "0:255:192:192:192",
+                  "padding": 2.0
+                },
+                "divider": {
+                  "enabled": true,
+                  "color": "0:255:128:128:128",
+                  "padding": 2.0
+                }
+              }
+            },
+            "petItem": {
+              "enabled": true,
+              "placement": "BOTTOM_RIGHT",
+              "scale": 1.0
+            }
+          },
+          "expSharePets": {
+            "enabled": true,
+            "organization": {
+              "placement": "ORBIT",
+              "groupOrientation": "VERTICAL",
+              "subOrbit": {
+                "orbitDistance": 1.0,
+                "orbitDirection": "CLOCKWISE",
+                "orbitSpeed": 20.0
+              }
+            },
+            "icon": {
+              "iconSpacing": 1.0,
+              "enabled": true,
+              "skinAnimation": true,
+              "skinAnimationSpeed": 1.0,
+              "scale": 1.0,
+              "rotation": {
+                "staticRotation": {
+                  "xRotation": 0.0,
+                  "yRotation": 0.0,
+                  "zRotation": 0.0
+                },
+                "spinRotation": {
+                  "speedX": 0.0,
+                  "speedY": 0.0,
+                  "speedZ": 0.0
+                }
+              }
+            },
+            "rarityBackground": {
+              "enabled": true,
+              "customization": {
+                "padding": 2.4,
+                "commonColor": "0:255:255:255:255",
+                "uncommonColor": "0:255:85:255:85",
+                "rareColor": "0:255:85:85:255",
+                "epicColor": "0:255:170:0:170",
+                "legendaryColor": "0:255:255:170:0",
+                "mythicColor": "0:255:255:85:255"
+              },
+              "borderRing": {
+                "enabled": true,
+                "progress": {
+                  "filledColor": "0:255:0:255:255",
+                  "unfilledColor": "0:255:192:192:192",
+                  "padding": 2.0
+                },
+                "divider": {
+                  "enabled": true,
+                  "color": "0:255:128:128:128",
+                  "padding": 2.0
+                }
+              }
+            },
+            "petItem": {
+              "enabled": true,
+              "placement": "BOTTOM_RIGHT",
+              "scale": 1.0
+            },
+            "activeSlotsOnly": false,
+            "disabledOpacity": 0.5
+          }
+        },
+        "text": {
+          "equippedPet": {
+            "enabledTexts": [
+              "PET_NAME",
+              "NEXT_LEVEL",
+              "TOTAL_XP",
+              "HELD_ITEM"
+            ],
+            "textLabels": true,
+            "nameLevel": true,
+            "nameSkinSymbol": true,
+            "showOverflowXp": false,
+            "nextLevelPercent": true,
+            "xpFormat": "DEFAULT",
+            "textScale": 1.0,
+            "textLocation": "RIGHT",
+            "centerTarget": "ALL_PET_VISUALS",
+            "verticalAlign": "CENTER",
+            "horizontalAlign": "LEFT"
+          },
+          "expSharePets": {
+            "enabled": true,
+            "textMode": "BUNDLED_WITH_MAIN",
+            "bundledLocation": "BELOW",
+            "bundledSpacing": 9,
+            "textScale": 1.0,
+            "enabledTexts": [
+              "PET_NAME",
+              "NEXT_LEVEL",
+              "TOTAL_XP"
+            ],
+            "textLabels": true,
+            "nameLevel": true,
+            "nameSkinSymbol": true,
+            "nextLevelPercent": true,
+            "xpFormat": "DEFAULT",
+            "textLocation": "RIGHT",
+            "verticalAlign": "CENTER",
+            "horizontalAlign": "LEFT"
+          }
+        },
+        "preview": {
+          "scale": 1.0
+        }
+      },
+      "settings": {}
+    },
+    "visiblePetPosition": {
+      "enabled": false,
+      "settings": {
+        "stopBouncing": true
+      },
+      "details": {
+        "heightOffset": 0.0
+      }
+    },
+    "highlightActivePet": false,
+    "hideAutopet": false
+  },
+  "utilities": {
+    "autoSprint": {
+      "enabled": false,
+      "settings": {
+        "isConditionActivationReversed": false,
+        "combinations": []
+      }
+    },
+    "shortWarpCommands": false,
+    "screenshotManager": {
+      "enabled": false,
+      "settings": {
+        "isClipboardCopyEnabled": true,
+        "managerKey": 61
+      },
+      "details": {
+        "isSimplePreviewEnabled": false
+      }
+    },
+    "deathSounds": {
+      "enabled": true,
+      "settings": {
+        "volume": 50
+      }
+    }
+  },
+  "fixes": {
+    "preventSkyBlockMenuOpeningOnInventoryDrop": false,
+    "isHeldItemUpdateFixEnabled": false,
+    "hideThrowingAxeGhostBlocks": false,
+    "isCenteredCrosshairFixEnabled": true,
+    "hideGlitchMobs": true,
+    "hideBuggedNameplates": true,
+    "playerHeadSkinFix": true
+  },
+  "settings": {
+    "configMenuAppearance": {
+      "searchHighlightColor": "0:96:48:255:48",
+      "selectedCategoryColor": "0:255:85:255:255",
+      "categoryColor": "0:255:170:170:170",
+      "subcategoryColor": "0:255:85:85:85"
+    },
+    "hudAppearance": {
+      "backgroundColor": "0:176:16:16:16"
+    }
+  }
+}

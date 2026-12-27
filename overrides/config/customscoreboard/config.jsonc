@@ -1,0 +1,245 @@
+{
+  "rconfig:version": 13,
+  "enabled": true,
+  "hideWhenTab": false,
+  "hideWhenChat": false,
+  "hideWhenF3": false,
+  "hide_hypixel": true,
+  "text_shadow": true,
+  "customLines": true,
+  "actions": true,
+  "outsideSkyBlock": false,
+  "updateEveryTick": false,
+  "update_notification": false,
+  "unknownLinesWarning": true,
+  "customization": {
+    "appearance": [
+      "TITLE",
+      "LOBBY",
+      "SEPARATOR",
+      "DATE",
+      "TIME",
+      "AREA",
+      "SEPARATOR",
+      "PURSE",
+      "MOTES",
+      "BITS",
+      "BRASS",
+      "SOWDUST",
+      "KERNELS",
+      "GEMS",
+      "HEAT",
+      "COLD",
+      "NORTH_STARS",
+      "SOULFLOW",
+      "SEPARATOR",
+      "PET",
+      "OBJECTIVE",
+      "SLAYER",
+      "QUIVER",
+      "EVENTS",
+      "POWDER",
+      "PARTY"
+    ],
+    "events": [
+      "SPOOKY",
+      "DUNGEONS",
+      "ESSENCE",
+      "KUUDRA",
+      "TRAPPER",
+      "JACOBS_CONTEST",
+      "GARDEN",
+      "DOJO",
+      "QUEUE",
+      "SERVER_RESTART",
+      "JACOB_MEDALS",
+      "CARNIVAL",
+      "VOTING",
+      "BROODMOTHER",
+      "ANNIVERSARY",
+      "DAMAGE",
+      "REDSTONE",
+      "MINING",
+      "FLIGHT_DURATION",
+      "DARK_AUCTION",
+      "WINTER",
+      "NEW_YEAR",
+      "MAGMA_BOSS",
+      "RIFT",
+      "FORAGING"
+    ],
+    "tablistLines": [],
+    "chunkedStats": [
+      "PURSE",
+      "MOTES",
+      "BANK",
+      "BITS",
+      "BRASS",
+      "SOWDUST",
+      "GEMS",
+      "HEAT",
+      "COLD",
+      "NORTH_STARS"
+    ],
+    "statsPerLine": 3,
+    "useHypixelTitle": true,
+    "titleAlignment": "CENTER",
+    "titleUseCustomText": false,
+    "useCustomTitleOutsideSkyBlock": false,
+    "titleText": [
+      ""
+    ],
+    "footerAlignment": "CENTER",
+    "footerUseCustomText": false,
+    "footerText": [
+      ""
+    ],
+    "alphaFooterText": [
+      ""
+    ],
+    "scale": 1.0,
+    "lineSpacing": 0,
+    "vertical_alignment": "CENTER",
+    "horizontal_alignment": "RIGHT",
+    "position": {
+      "x": 535,
+      "y": 141,
+      "scale": 1.0,
+      "alignment": "START"
+    },
+    "defaultTextAlignment": "START",
+    "enableCustomPrefixes": false,
+    "pursePrefix": [
+      "Purse:"
+    ],
+    "piggyPrefix": [
+      "Piggy:"
+    ],
+    "bankPrefix": [
+      "Bank:"
+    ],
+    "motesPrefix": [
+      "Motes:"
+    ],
+    "bitsPrefix": [
+      "Bits:"
+    ],
+    "brassPrefix": [
+      "Brass:"
+    ],
+    "sowdustPrefix": [
+      "Sowdust:"
+    ],
+    "kernelsPrefix": [
+      "Kernels:"
+    ],
+    "heatPrefix": [
+      "Heat:"
+    ],
+    "coldPrefix": [
+      "Cold:"
+    ],
+    "northStarsPrefix": [
+      "North Stars:"
+    ],
+    "soulflowPrefix": [
+      "Soulflow:"
+    ],
+    "gemsPrefix": [
+      "Gems:"
+    ],
+    "cookieBuffPrefix": [
+      "Cookie Buff:"
+    ],
+    "petPrefix": [
+      "Pet:"
+    ],
+    "godPotionPrefix": [
+      "God Potion:"
+    ],
+    "maxwellPowerPrefix": [
+      "Power:"
+    ],
+    "maxwellTuningPrefix": [
+      "Tunings:"
+    ],
+    "playerCountPrefix": [
+      "Players:"
+    ],
+    "flightDurationPrefix": [
+      "Flight Duration:"
+    ]
+  },
+  "Background": {
+    "enabled": true,
+    "color": 1677721600,
+    "padding": 5,
+    "margin": 0,
+    "radius": 5,
+    "blurEnabled": false,
+    "minWidth": 0,
+    "minHeight": 0,
+    "borderEnabled": false,
+    "borderSize": 3,
+    "borderColorTopLeft": -13458981,
+    "borderColorTopRight": -13444158,
+    "borderColorBottomLeft": -14039890,
+    "borderColorBottomRight": -13906054,
+    "imageBackground": false,
+    "unlimitedGifFrames": false,
+    "imageBackgroundTransparency": 90,
+    "customImageFile": ""
+  },
+  "line_modification": {
+    "dateFormat": "US_SLASH_MMDDYYYY",
+    "dateInLobbyCode": true,
+    "time24hFormat": false,
+    "includeMinutes": true,
+    "smoothTime": false,
+    "flightDurationFormat": "COLON",
+    "colored_month": true,
+    "indentLocationTimeLines": false,
+    "number_format": "LONG",
+    "number_display_format": "TEXT_COLOR_NUMBER",
+    "forcedLocale": false,
+    "showCurrencyGain": true,
+    "bits_available": false,
+    "gemsAlwaysCompact": true,
+    "bankAlwaysCompact": true,
+    "coopBankLayout": "PERSONAL_COOP",
+    "piggy": false,
+    "gemsCommunityCenter": false,
+    "hidePurseInDungeons": true,
+    "slayerLevel": false,
+    "magicalPower": false,
+    "color_arrow": true,
+    "arrow_display": "NUMBER",
+    "powderDisplay": "CURRENT",
+    "hypixel_powder": true,
+    "addBetterTogetherTitle": false,
+    "profile_name": false,
+    "party_everywhere": true,
+    "max_party": 5,
+    "party_leader": true,
+    "petPrefix": true,
+    "pet_max": false,
+    "mayor_time": false,
+    "mayorPerksDisplay": "OFF",
+    "showFoxyEvent": true,
+    "ministerDisplay": "OFF",
+    "showJerryInMinister": false,
+    "all_events": true,
+    "separatorBetweenEvents": false,
+    "showEventPrefix": true,
+    "tablistEventsInDungeon": true,
+    "showActiveOnly": false,
+    "hideSlayerOutsideSlayerAreas": false,
+    "consecutive_separator": true,
+    "separators_start_end": true
+  },
+  "compatibility": {
+    "scoreboardOverhaul": true,
+    "skyblockLevelColor": false,
+    "overrideSkyHanniScoreboard": true
+  }
+}

@@ -1,0 +1,1231 @@
+{
+    // The version of the config file. Do not change this unless you know what you are doing.
+    "rconfig:version": 0,
+    /*
+     * Keybind to open the HUD editing GUI (/rfumove).
+     * Type: Integer
+     */
+    "moveHudKeybind": 0,
+    /*
+     * Internal version used for config migrations.
+     * Type: Integer
+     */
+    "rfuConfigVersion": 12,
+    "General Fishing": {
+        /*
+         * The max ammount of downtime for the trackers to reset in minutes, also used as the window (e.g. 5 -> sc/h during last 5 minutes)
+         * Range: 5 - 60
+         */
+        "fishingTime": 5,
+        // Makes the fishing display pause instead of resetting when the downtime limit is reached. You need to use /rfuresetsession or restart the game to reset it.
+        "pauseSessionOnWindowReached": false,
+        /*
+         * Keybind to manually pause the fishing session.
+         * Type: Integer
+         */
+        "pauseKeybind": 0,
+        // Enable custom keybinds when fishing.
+        "overrideFishingKeybinds": false,
+        // Disables custom keybind overrides when a rare sea creature is nearby.
+        "disableOnRareSC": true,
+        // Overrides hotbar 1-9 and left/right click keybinds while fishing.
+        "customBinds": {
+            /*
+             * Keybind to immediately disable all overrides.
+             * Type: Integer
+             */
+            "resetBindsKeybind": 0,
+            /*
+             * Keybind for hotbar slot 1 when fishing.
+             * Type: Integer
+             */
+            "fishingHotbar1": 49,
+            /*
+             * Keybind for hotbar slot 2 when fishing.
+             * Type: Integer
+             */
+            "fishingHotbar2": 50,
+            /*
+             * Keybind for hotbar slot 3 when fishing.
+             * Type: Integer
+             */
+            "fishingHotbar3": 51,
+            /*
+             * Keybind for hotbar slot 4 when fishing.
+             * Type: Integer
+             */
+            "fishingHotbar4": 52,
+            /*
+             * Keybind for hotbar slot 5 when fishing.
+             * Type: Integer
+             */
+            "fishingHotbar5": 53,
+            /*
+             * Keybind for hotbar slot 6 when fishing.
+             * Type: Integer
+             */
+            "fishingHotbar6": 54,
+            /*
+             * Keybind for hotbar slot 7 when fishing.
+             * Type: Integer
+             */
+            "fishingHotbar7": 55,
+            /*
+             * Keybind for hotbar slot 8 when fishing.
+             * Type: Integer
+             */
+            "fishingHotbar8": 56,
+            /*
+             * Keybind for hotbar slot 9 when fishing.
+             * Type: Integer
+             */
+            "fishingHotbar9": 57,
+            /*
+             * Keybind for left click (attack) when fishing.
+             * Type: Integer
+             */
+            "fishingLeftClick": -100,
+            /*
+             * Keybind for right click (use item) when fishing.
+             * Type: Integer
+             */
+            "fishingRightClick": -101
+        },
+        // Enables the Fishing display
+        "fishTrackingDisplay": true,
+        /*
+         * Select which items to track in the display. The display is read like this: Window Rate [Overall Rate] (Total)
+         * Valid Values: SC_H, XP_H, TIMER, OVERALL
+         */
+        "fishTrackingItems": [
+            "SC_H",
+            "XP_H",
+            "TIMER",
+            "OVERALL"
+        ],
+        // Only show the display when you're fishing
+        "fishTrackingOnlyWhenFishing": true,
+        // Toggles the deployable display
+        "deployableDisplay": true,
+        /*
+         * Select which deployable timers to display.
+         * Valid Values: FLARE, UMBERELLA, FLUX
+         */
+        "deployableTimerDisplay": [
+            "FLARE",
+            "UMBERELLA",
+            "FLUX"
+        ],
+        // Toggle and edit the title, subtitle, duration, and preview.
+        "deployable": {
+            // Enable this alert and show its settings.
+            "enabled": true,
+            // Supports & color and formatting codes. Placeholders: {name}, {color}
+            "titleTemplate": "{color}&l{name} Expired!",
+            // Leave blank for no subtitle. Supports & codes. Placeholders: {name}, {color}
+            "subtitleTemplate": "",
+            /*
+             * Time the title stays visible, excluding fades. Rounded to 0.05 seconds (one tick).
+             * Range: 0 - 30
+             */
+            "durationSeconds": 0.5,
+            // Play this alert's sound when it triggers.
+            "sound": true,
+            /*
+             * Volume of this alert's sound.
+             * Range: 0 - 500
+             */
+            "volume": 100,
+            /*
+             * Select which deployables trigger alerts and party messages.
+             * Valid Values: FLARE, UMBERELLA, FLUX
+             */
+            "types": [
+                "FLARE",
+                "UMBERELLA",
+                "FLUX"
+            ]
+        },
+        // Sends a party message when a nearby deployable expires.
+        "deployableExpiredPartyMessage": false,
+        // Automatically send messages when you get a double hook!
+        "toggleDoubleHookMessages": false,
+        // The messages sent to chat when you get a double hook. It will pick one at random.
+        "doubleHookMessages": [
+            "o/ &9~~~~~~~|&f_&9|",
+            "o| &9~~~~~~~&c.&9~",
+            "o| &9~~~~~~~&c*&9~",
+            "o| &9~~~~~~&3<><",
+            "o| &9~~~~&3<><&9~~",
+            "o| &9~~&3<><&9~~~~",
+            "\\o/ &3<><&9~~~~~",
+            "( ^_^) &b[ &3<>< &b]",
+            "( >_<) &b[ &3RFU &b]"
+        ],
+        // Makes double hook messages random
+        "randomDoubleHookMessages": false,
+        // Toggle and edit the title, subtitle, duration, and preview.
+        "failCast": {
+            // Enable this alert and show its settings.
+            "enabled": true,
+            // Supports & color and formatting codes. Placeholders: None
+            "titleTemplate": "&c&lFailed Cast!",
+            // Leave blank for no subtitle. Supports & codes. Placeholders: None
+            "subtitleTemplate": "",
+            /*
+             * Time the title stays visible, excluding fades. Rounded to 0.05 seconds (one tick).
+             * Range: 0 - 30
+             */
+            "durationSeconds": 0.25,
+            // Play this alert's sound when it triggers.
+            "sound": true,
+            /*
+             * Volume of this alert's sound.
+             * Range: 0 - 500
+             */
+            "volume": 100
+        },
+        // Toggle and edit the title, subtitle, duration, and preview.
+        "noBait": {
+            // Enable this alert and show its settings.
+            "enabled": true,
+            // Supports & color and formatting codes. Placeholders: None
+            "titleTemplate": "&c&lNO BAIT!",
+            // Leave blank for no subtitle. Supports & codes. Placeholders: None
+            "subtitleTemplate": "",
+            /*
+             * Time the title stays visible, excluding fades. Rounded to 0.05 seconds (one tick).
+             * Range: 0 - 30
+             */
+            "durationSeconds": 0.5
+        },
+        // Toggle and edit the title, subtitle, duration, and preview.
+        "missingRodPiece": {
+            // Enable this alert and show its settings.
+            "enabled": true,
+            // Supports & color and formatting codes. Placeholders: {pieces}
+            "titleTemplate": "&c&lMISSING ROD PIECE!",
+            // Leave blank for no subtitle. Supports & codes. Placeholders: {pieces}
+            "subtitleTemplate": "&7{pieces}",
+            /*
+             * Time the title stays visible, excluding fades. Rounded to 0.05 seconds (one tick).
+             * Range: 0 - 30
+             */
+            "durationSeconds": 0.5
+        },
+        // Toggle and edit the title, subtitle, duration, and preview.
+        "noFishingArmor": {
+            // Enable this alert and show its settings.
+            "enabled": true,
+            // Supports & color and formatting codes. Placeholders: None
+            "titleTemplate": "&c&lNO FISHING ARMOR!",
+            // Leave blank for no subtitle. Supports & codes. Placeholders: None
+            "subtitleTemplate": "",
+            /*
+             * Time the title stays visible, excluding fades. Rounded to 0.05 seconds (one tick).
+             * Range: 0 - 30
+             */
+            "durationSeconds": 0.5
+        },
+        // Alerts when fishing without an active Moby-Duck buff. Toggle and edit the title, subtitle, duration, and preview.
+        "noMobyDuck": {
+            // Enable this alert and show its settings.
+            "enabled": false,
+            // Supports & color and formatting codes. Placeholders: None
+            "titleTemplate": "&c&lNO MOBY-DUCK!",
+            // Leave blank for no subtitle. Supports & codes. Placeholders: None
+            "subtitleTemplate": "",
+            /*
+             * Time the title stays visible, excluding fades. Rounded to 0.05 seconds (one tick).
+             * Range: 0 - 30
+             */
+            "durationSeconds": 0.5
+        },
+        // Display the current rod timer on screen
+        "rodTimerDisplay": false,
+        /*
+         * How the rod timer looks.
+         * Valid Values: DEFAULT, GREATCATCH_1, GREATCATCH_2, CUSTOM
+         */
+        "rodTimerStyle": "DEFAULT",
+        // Text shown when the rod timer ends. Supports & color and formatting codes.
+        "rodTimerReadyText": "!!!",
+        // Edit the texts and bar of the custom rod timer style.
+        "rodTimerCustom": {
+            // Text shown while the timer is counting down. Placeholders: {time} = seconds left, {bar} = the bar configured below.
+            "countdownText": "&b🎣 &a[{bar}&a] &e&l{time}",
+            // Text shown when the rod timer ends.
+            "readyText": "&a&lREEL IN!",
+            // The text used to build the {bar}.
+            "barSymbol": "|",
+            /*
+             * How many symbols the {bar} has.
+             * Range: 1 - 100
+             */
+            "barLength": 25,
+            // Makes the {bar} lose symbols as the timer runs out, instead of filling up with color.
+            "shrinkingBar": false,
+            // Codes for the part of the {bar} that is already filled. Not used by the shrinking bar.
+            "filledColor": "&a",
+            // Color of the part of the {bar} that is still left
+            "remainingColor": "&c",
+            /*
+             * Which side of the timer stays still as it changes size.
+             * Valid Values: LEFT, CENTER, RIGHT
+             */
+            "alignment": "CENTER"
+        },
+        // Plays a sound when the fishing stream approaches, increasing in pitch.
+        "rodTimerSound": false,
+        // Mutes Ghast cries in Backwater Bayou, Elder Guardian moans in the Crimson Isle, totem activation in Jerry's Workshop, and Jade Dragon sounds in Galatea.
+        "muteAnnoyingSounds": false,
+        // Silences all other audios.
+        "muteNonRfuSounds": false,
+        // Display nearby bobbers and Bobbin' Time bonus on screen
+        "bobbinTimeDisplay": true,
+        /*
+         * Select which bonuses appear.
+         * Valid Values: PERCENTAGE, MAGIC_FIND, TRACKING
+         */
+        "bobbinTimeBonuses": [
+            "PERCENTAGE",
+            "MAGIC_FIND",
+            "TRACKING"
+        ],
+        // Shows a timer for the Frozen Blazing Aura.
+        "frozenBlazeDisplay": true,
+        // Display the Moby-Duck Fishing Wisdom buff timer on screen.
+        "mobyDuckDisplay": true,
+        // Replaces the stack size in the 9th hotbar slot with the actual remaining bait count.
+        "showActualBaitCount": true,
+        // Changes water's appearance, color, and fog.
+        "customWater": false,
+        /*
+         * Pick the liquid style for the custom water.
+         * Valid Values: LAVA, WATER
+         */
+        "customWaterLiquid": "LAVA",
+        // Overrides the liquid's original colors.
+        "customWaterCustomColor": false,
+        /*
+         * Changes the color of the liquid.
+         * [Color Format: RGB]
+         */
+        "customWaterColor": -12618012,
+        /*
+         * The opacity of the water.
+         * Range: 0 - 100
+         */
+        "waterTextureOpacity": 70.588234,
+        /*
+         * Changes the darkest shades of lava.
+         * [Color Format: RGB]
+         */
+        "customWaterDarkColor": -6613248,
+        /*
+         * Changes the middle shades and fog of lava.
+         * [Color Format: RGB]
+         */
+        "customWaterMidtoneColor": -39936,
+        /*
+         * Changes the brightest shades of lava.
+         * [Color Format: RGB]
+         */
+        "customWaterHighlightColor": -171,
+        /*
+         * The opacity of the lava.
+         * Range: 0 - 100
+         */
+        "lavaTextureOpacity": 100.0,
+        // Removes the fog while inside the water.
+        "customWaterDisableFog": false
+    },
+    "Daily Streaks": {
+        // Tracks your daily fishing streak and daily challenges.
+        "dailyStreakEnabled": true,
+        // Toggle whether the daily streak hud is displayed
+        "dailyStreakHudEnabled": true,
+        // Sends a subtle summary of your daily streak status in chat when joining.
+        "showLoginNotification": true,
+        // Hides the daily streak HUD element when all daily challenges for today are completed.
+        "autoHideCompletedHud": true,
+        // Plays a sound when you complete a daily challenge or daily streak.
+        "completionSound": true,
+        /*
+         * The volume for daily challenge completion sound in %.
+         * Range: 0 - 500
+         */
+        "completionVolume": 100
+    },
+    "Lava Fishing": {
+        // Pro hint: Don't die
+        "jawbus_hard_mode": false,
+        // Tracks Jawbus' invulnerability in its phases.
+        "jawbusInvulnerabilityTimer": true,
+        // Toggle and edit the title, subtitle, duration, and preview.
+        "jawbusDeath": {
+            // Enable this alert and show its settings.
+            "enabled": true,
+            // Supports & color and formatting codes. Placeholders: {player}
+            "titleTemplate": "&8☠ &7{player} &8☠",
+            // Leave blank for no subtitle. Supports & codes. Placeholders: {player}
+            "subtitleTemplate": "&cwas killed by Lord Jawbus",
+            /*
+             * Time the title stays visible, excluding fades. Rounded to 0.05 seconds (one tick).
+             * Range: 0 - 30
+             */
+            "durationSeconds": 0.5,
+            // Play this alert's sound when it triggers.
+            "sound": true,
+            /*
+             * Volume of this alert's sound.
+             * Range: 0 - 500
+             */
+            "volume": 100
+        },
+        // Visually transforms Squids named 'Plhlegblast' into Glow Squids
+        "plhlegblastGlow": true,
+        // Sends a party message when a Vanquisher spawns.
+        "vanquisherPartyMessages": true,
+        // The message sent when a Vanquisher spawns and you are not fishing. Params: {count}, {coords}
+        "vanquisherPartyMessageNoFishing": "A Vanquisher has spawned! {coords}",
+        // The message sent when a Vanquisher spawns and you are fishing. Params: {count}, {coords}
+        "vanquisherPartyMessageFishing": "A Vanquisher has spawned! #{count} SCs",
+        // Highlights the random lava stuff while trades is open.
+        "highlightItemsToSell": false,
+        // Shows a world border on the Crimson Isle, only on the spider's den side.
+        "showCrimsonIsleWorldBorder": true,
+        // Changes lava's appearance, color, and fog. Just don't forget it's still lava!
+        "customLava": false,
+        /*
+         * Pick the liquid style for the custom lava.
+         * Valid Values: LAVA, WATER
+         */
+        "customLavaLiquid": "WATER",
+        // Overrides the liquid's original colors.
+        "customLavaCustomColor": true,
+        /*
+         * Changes the color of the liquid.
+         * [Color Format: RGB]
+         */
+        "customLavaColor": -12618012,
+        /*
+         * The opacity of the water.
+         * Range: 0 - 100
+         */
+        "waterTextureOpacity": 70.588234,
+        /*
+         * Changes the darkest shades of the lava.
+         * [Color Format: RGB]
+         */
+        "customLavaDarkColor": -6613248,
+        /*
+         * Changes the middle shades and fog of the lava.
+         * [Color Format: RGB]
+         */
+        "customLavaMidtoneColor": -39936,
+        /*
+         * Changes the brightest shades of the lava.
+         * [Color Format: RGB]
+         */
+        "customLavaHighlightColor": -171,
+        /*
+         * The opacity of the lava.
+         * Range: 0 - 100
+         */
+        "lavaTextureOpacity": 100.0,
+        // Removes the fog while inside the lava/water.
+        "customLavaDisableFog": false,
+        // Hides the first-person fire overlay and flames on players/bobbers.
+        "customLavaHideFire": false
+    },
+    "Hot Spots": {
+        // Makes hotspots highlighted and hides the particles
+        "highlightHotSpots": true,
+        /*
+         * The opacity of the hotspot highlight border
+         * Range: 0 - 255
+         */
+        "hotspotBorderOpacity": 100,
+        // Hides the hotspot texts.
+        "hideHotspotText": false,
+        // Only hides a hotspot's text while you are inside it.
+        "hideHotspotTextWhenInside": false,
+        /*
+         * Points a line to the best hotspot when hotspot fishing.
+         * Only points to hotspots that have had their HOTSPOT text previously seen on screen or had their coordinates shared.
+         * Should be fine, but §cuse at your own risk!
+         */
+        "hotspotPointer": false,
+        /*
+         * Drag to reorder the priority for the hotspot pointer.
+         * Valid Values: DOUBLE_HOOK, SEA_CREATURE, FISHING_SPEED, UNKNOWN, TROPHY, TREASURE, SHARD
+         */
+        "hotspotPointerPriority": [
+            "DOUBLE_HOOK",
+            "SEA_CREATURE",
+            "FISHING_SPEED",
+            "TROPHY",
+            "TREASURE",
+            "SHARD"
+        ],
+        // Toggle and edit the title, subtitle, duration, and preview.
+        "noTikiMask": {
+            // Enable this alert and show its settings.
+            "enabled": true,
+            // Supports & color and formatting codes. Placeholders: None
+            "titleTemplate": "&c&lNO TIKI MASK!",
+            // Leave blank for no subtitle. Supports & codes. Placeholders: None
+            "subtitleTemplate": "",
+            /*
+             * Time the title stays visible, excluding fades. Rounded to 0.05 seconds (one tick).
+             * Range: 0 - 30
+             */
+            "durationSeconds": 0.5
+        },
+        // Toggle and edit the title, subtitle, duration, and preview.
+        "hotspotExpired": {
+            // Enable this alert and show its settings.
+            "enabled": true,
+            // Supports & color and formatting codes. Placeholders: None
+            "titleTemplate": "&6&lHotspot Expired!",
+            // Leave blank for no subtitle. Supports & codes. Placeholders: None
+            "subtitleTemplate": "",
+            /*
+             * Time the title stays visible, excluding fades. Rounded to 0.05 seconds (one tick).
+             * Range: 0 - 30
+             */
+            "durationSeconds": 0.5,
+            // Play this alert's sound when it triggers.
+            "sound": true,
+            /*
+             * Volume of this alert's sound.
+             * Range: 0 - 500
+             */
+            "volume": 100
+        },
+        // Alerts when your bobber lands or moves outside a hotspot. Toggle and edit the title, subtitle, duration, and preview.
+        "outsideHotspot": {
+            // Enable this alert and show its settings.
+            "enabled": false,
+            // Supports & color and formatting codes. Placeholders: None
+            "titleTemplate": "&c&lOUTSIDE HOTSPOT!",
+            // Leave blank for no subtitle. Supports & codes. Placeholders: None
+            "subtitleTemplate": "",
+            /*
+             * Time the title stays visible, excluding fades. Rounded to 0.05 seconds (one tick).
+             * Range: 0 - 30
+             */
+            "durationSeconds": 0.5
+        },
+        // Shows a clickable share message for nearby hotspots.
+        "shareHotspotAlert": true,
+        /*
+         * Choose the chat the hotspot message is sent to.
+         * Valid Values: PARTY, ALL_CHAT
+         */
+        "autoShareHotspotChat": "PARTY",
+        // Automatically shares nearby hotspots in the selected chat during a fishing session.
+        "autoShareHotspot": false,
+        /*
+         * Keybind to share the nearest hotspot in the selected chat.
+         * Type: Integer
+         */
+        "shareHotspotKey": 0
+    },
+    "Ink Fishing": {
+        // Enables the Ink Tracking display
+        "inkTrackingDisplay": true,
+        /*
+         * Select which items to track in the ink display.
+         * Valid Values: INK_H, UPTIME, INK_TOT, INKLING, SQUIDS, INK_GOAL, ETA, OVERALL
+         */
+        "inkTrackingItems": [
+            "INK_H",
+            "UPTIME",
+            "INK_TOT",
+            "INKLING",
+            "SQUIDS",
+            "INK_GOAL",
+            "ETA",
+            "OVERALL"
+        ],
+        // Only show the display when you're ink fishing
+        "fishTrackingOnlyWhenFishing": true,
+        /*
+         * Set an ink collection goal here!
+         * Type: Integer
+         */
+        "goalInk": 50000,
+        // Alerts when fishing without rain in the Park. Toggle and edit the title, subtitle, duration, and preview.
+        "noRain": {
+            // Enable this alert and show its settings.
+            "enabled": false,
+            // Supports & color and formatting codes. Placeholders: None
+            "titleTemplate": "&c&lNO RAIN!",
+            // Leave blank for no subtitle. Supports & codes. Placeholders: None
+            "subtitleTemplate": "&7Go to Vanessa!",
+            /*
+             * Time the title stays visible, excluding fades. Rounded to 0.05 seconds (one tick).
+             * Range: 0 - 30
+             */
+            "durationSeconds": 0.5
+        },
+        // Alerts when fishing in the Park without your Chum or Chumcap Bucket. Toggle and edit the title, subtitle, duration, and preview.
+        "noChumBucket": {
+            // Enable this alert and show its settings.
+            "enabled": false,
+            // Supports & color and formatting codes. Placeholders: None
+            "titleTemplate": "&c&lNO CHUM BUCKET!",
+            // Leave blank for no subtitle. Supports & codes. Placeholders: None
+            "subtitleTemplate": "",
+            /*
+             * Time the title stays visible, excluding fades. Rounded to 0.05 seconds (one tick).
+             * Range: 0 - 30
+             */
+            "durationSeconds": 0.5
+        },
+        // Toggle and edit the title, subtitle, duration, and preview.
+        "rain": {
+            // Enable this alert and show its settings.
+            "enabled": true,
+            // Supports & color and formatting codes. Placeholders: None
+            "titleTemplate": "&b&lRain Expired!",
+            // Leave blank for no subtitle. Supports & codes. Placeholders: None
+            "subtitleTemplate": "&7Go to Vanessa!",
+            /*
+             * Time the title stays visible, excluding fades. Rounded to 0.05 seconds (one tick).
+             * Range: 0 - 30
+             */
+            "durationSeconds": 1.0,
+            // Play this alert's sound when it triggers.
+            "sound": true,
+            /*
+             * Volume of this alert's sound.
+             * Range: 0 - 500
+             */
+            "volume": 100
+        }
+    },
+    "Jerry Fishing": {
+        // Toggle and edit the title, subtitle, duration, and preview.
+        "reindrake": {
+            // Enable this alert and show its settings.
+            "enabled": true,
+            // Supports & color and formatting codes. Placeholders: {reindrakes}
+            "titleTemplate": "&c&l{reindrakes}!",
+            // Leave blank for no subtitle. Supports & codes. Placeholders: {reindrakes}
+            "subtitleTemplate": "",
+            /*
+             * Time the title stays visible, excluding fades. Rounded to 0.05 seconds (one tick).
+             * Range: 0 - 30
+             */
+            "durationSeconds": 1.0
+        }
+    },
+    "Lotus Atoll": {
+        // Displays a percentage scale above lilypads on Lotus Atoll when they grow/shrink or move.
+        "lilypadSizeDisplay": true,
+        // Displays active frogcoin blessings on the Lotus Atoll.
+        "frogcoinBlessingDisplay": true
+    },
+    "Trophy Fishing": {
+        // Displays trophy pity progress on the screen.
+        "trophyPityDisplay": true,
+        // Makes the pity display only display recently caught trophies
+        "displayRecentTrophies": true,
+        // Displays progress towards Gold tier on the pity display.
+        "showGoldPity": false,
+        // Displays progress towards Diamond tier on the pity display.
+        "showDiamondPity": true,
+        /*
+         * Select which trophy fishes should be shown on the pity display.
+         * Valid Values: STEAMING_HOT_FLOUNDER, SULPHUR_SKITTER, BLOBFISH, GUSHER, OBFUSCATED_1, SLUGFISH, FLYFISH, OBFUSCATED_2, VOLCANIC_STONEFISH, LAVAHORSE, VANILLE, MANA_RAY, OBFUSCATED_3, SKELETON_FISH, MOLDFIN, SOULFISH, KARATE_FISH, GOLDEN_FISH
+         */
+        "displayedTrophyFishes": [
+            "STEAMING_HOT_FLOUNDER",
+            "SULPHUR_SKITTER",
+            "BLOBFISH",
+            "GUSHER",
+            "OBFUSCATED_1",
+            "SLUGFISH",
+            "FLYFISH",
+            "OBFUSCATED_2",
+            "VOLCANIC_STONEFISH",
+            "LAVAHORSE",
+            "VANILLE",
+            "MANA_RAY",
+            "OBFUSCATED_3",
+            "SKELETON_FISH",
+            "MOLDFIN",
+            "SOULFISH",
+            "KARATE_FISH",
+            "GOLDEN_FISH"
+        ],
+        /*
+         * Select which trophy frogs should be shown on the pity display.
+         * Valid Values: COMMON_FROG, LEAP_FROG, WETLANDS_FROG, REALITY_HOPPER, EXPLODING_FROG, SEA_FROG, BLESSED_FROG, BULLFROG, TREE_FROG, CAVE_FROG, HIGHLANDS_FROG, PUDDLE_JUMPER
+         */
+        "displayedTrophyFrogs": [
+            "COMMON_FROG",
+            "LEAP_FROG",
+            "WETLANDS_FROG",
+            "REALITY_HOPPER",
+            "EXPLODING_FROG",
+            "SEA_FROG",
+            "BLESSED_FROG",
+            "BULLFROG",
+            "TREE_FROG",
+            "CAVE_FROG",
+            "HIGHLANDS_FROG",
+            "PUDDLE_JUMPER"
+        ],
+        // Replaces trophy frog and fish catch messages with a custom message.
+        "customTrophyMessageEnabled": true,
+        // Variables: {name}, {color}, {tier}, {tier_color}, {count}, {total}, {ordinal}, {amount}, {multi}, {pity}, {count}, {total}.
+        "customTrophyFishMessage": "&6&l TROPHY FISH! &fYou caught your &7{count}{ordinal} {color}{name} {tier_color}&l{tier}{multi}&f! {pity}",
+        // Variables: {name}, {color}, {tier}, {tier_color}, {count}, {total}, {ordinal}, {amount}, {multi}, {pity}, {count}, {total}.
+        "customTrophyFrogMessage": "&2&l TROPHY FROG! &fYou caught your &7{count}{ordinal} {color}{name} {tier_color}&l{tier}{multi}&f! {pity}",
+        // Gold and Diamond pity suffix. Variables: {pity}
+        "customTrophyPityCount": "&7({pity}&7)",
+        // Displays the 20s timer required to catch slugfish above the bobber, shorter if using slug pet.
+        "slugfishTimer": false,
+        // Shows the four block range around sulphur blocks while trophy fishing.
+        "sulphurSkitterRange": true,
+        /*
+         * Auto highlights sulphur blocks within 30 blocks. Manual lets you right-click a sponge to toggle its range.
+         * Valid Values: AUTO, MANUAL
+         */
+        "sulphurSkitterMode": "MANUAL",
+        // Displays fillet (Magmafish) and donation (Lotuses) rewards when opening Trophy Sacks.
+        "trophySackDisplay": true,
+        // Displays each individual trophy stored in the sack alongside its reward.
+        "trophySackShowBreakdown": true,
+        // Shows trophies with 0 stored count in the breakdown.
+        "trophySackShowEmpty": false
+    },
+    "Sea Creatures": {
+        /*
+         * Makes rare sea creatures glow.
+         * §cUse at your own risk!
+         */
+        "rareScGlow": false,
+        // Displays the invulnerability timer on rare sea creatures and Vanquishers.
+        "invulnerabilityTimer": true,
+        // Shows how long it took to kill a rare sea creature.
+        "timeToKill": true,
+        // Announces new personal bests.
+        "killTimePersonalBest": true,
+        // Shows the Magic Find bonus at death while wearing Bobbin' Time armor.
+        "bobbinTimeDeathMessage": true,
+        // Replaces standard catch messages with custom ones
+        "replaceCatchMessages": true,
+        // The template for the catch message. Available: {article}, {article_upper}, {name}, {style}, {color}, {plural}, {mob}, {mobs}
+        "catchMessageTemplate": "&3&lSEA CREATURE! &eYou caught {article} {style}&l{name}",
+        // The template for the double hook catch message. Available: {article}, {article_upper}, {name}, {style}, {color}, {plural}, {mob}, {mobs}
+        "doubleHookCatchMessageTemplate": "&9&lDOUBLE HOOK! &eYou caught two {style}&l{plural}",
+        // Toggle and edit the title, subtitle, duration, and preview.
+        "rareSc": {
+            // Enable this alert and show its settings.
+            "enabled": true,
+            // Supports & color and formatting codes. Placeholders: {article}, {article_upper}, {name}, {style}, {color}, {plural}, {mob}, {mobs}
+            "titleTemplate": "&6&l[&fα&6&l] {color}&l{name} &6&l[&fα&6&l]",
+            // Leave blank for no subtitle. Supports & codes. Placeholders: {article}, {article_upper}, {name}, {style}, {color}, {plural}, {mob}, {mobs}
+            "subtitleTemplate": "",
+            /*
+             * Time the title stays visible, excluding fades. Rounded to 0.05 seconds (one tick).
+             * Range: 0 - 30
+             */
+            "durationSeconds": 0.5,
+            // Play this alert's sound when it triggers.
+            "sound": true,
+            /*
+             * Volume of this alert's sound.
+             * Range: 0 - 500
+             */
+            "volume": 100
+        },
+        // Shows a sphere around rare sea creatures to display their lootshare range
+        "lootshareRange": true,
+        // Renders the lootshare range as a filled sphere
+        "filledLsRange": true,
+        // Sends a party message whenever you catch a rare sea creature.
+        "rarePartyMessages": true,
+        // Variables: {name} {total} {count}, {time}, {dh}, {coords}
+        "rarePartyMessage": "WOAH! A {name} just surfaced! {dh}Catch #{count} after {time}!",
+        // Shows a local chat message whenever you catch a rare sea creature while outside a party.
+        "rareMessagesOutsideParty": false,
+        // Supports color codes such as &4 and &b. Variables: {name}, {total}, {count}, {time}, {dh}, {coords}
+        "rareMessageOutsideParty": "&b&lWOAH! &eA &9{name} &ejust surfaced! &7{dh}&eCatch #{count} after {time}!",
+        // Sends a party message whenever you cocoon a rare sea creature.
+        "rareCocoonPartyMessages": true,
+        // Variables: {name} {total}, {coords}
+        "rareCocoonPartyMessage": "WOAH! A {name} was cocooned!",
+        // The text used in {dh}
+        "dhText": "(Double Hook) ",
+        // Enable health bars that appear when there's a rare mob in sight
+        "bossHealthBars": true,
+        // Makes the health bar blue whenever the mob is shurikened.
+        "coloredShurikenBar": true,
+        // Enables the Rare SC display
+        "rareScDisplay": true,
+        // Only show the display when you're fishing
+        "rareScOnlyWhenFishing": true,
+        /*
+         * Drag to reorder the data shown for each sea creature.
+         * Valid Values: STREAK, AVERAGE, TOTAL, TIME_SINCE
+         */
+        "rareScDisplayDataOrder": [
+            "STREAK",
+            "AVERAGE",
+            "TOTAL",
+            "TIME_SINCE"
+        ],
+        // Displays the number of active sea creatures owned by you.
+        "scCapDisplay": false
+    },
+    "Drops": {
+        /*
+         * Select which drops are considered rare for the mod.
+         * Valid Values: CHAIN_END_TIMES, BRIMSTONE_HANDLE, BURNT_TEXTS, RADIOACTIVE_VIAL, OCTOPUS_TENDRIL, TROUBLED_BUBBLE, TIKI_MASK, TITANOBOA_SHED, SNAKE_EYES, LUCKY_CLOVER_CORE, VIBRANT_CORAL, MOUND_OF_SEAGRASS, FLASH_BOOK, DEEP_SEA_ORB, TRUE_ICE, BABY_YETI_PET, MEGALODON_PET, PRINCE_CROWN_JEWEL, SEVERED_PINCER, SCUTTLER_SHELL, PYROCLASM_BOOK, REINFORCED_NETTING, ISOPOD_HUSK, DISTANT_ECHO, WATER_HYACINTH, PISCARY_BOOK, MAGMA_CORE
+         */
+        "rareDrops": [
+            "BURNT_TEXTS",
+            "RADIOACTIVE_VIAL",
+            "TIKI_MASK",
+            "TITANOBOA_SHED",
+            "SNAKE_EYES",
+            "LUCKY_CLOVER_CORE",
+            "FLASH_BOOK",
+            "DEEP_SEA_ORB",
+            "PRINCE_CROWN_JEWEL",
+            "SCUTTLER_SHELL",
+            "PYROCLASM_BOOK",
+            "CHAIN_END_TIMES",
+            "BRIMSTONE_HANDLE",
+            "OCTOPUS_TENDRIL",
+            "TROUBLED_BUBBLE",
+            "VIBRANT_CORAL",
+            "MOUND_OF_SEAGRASS",
+            "TRUE_ICE",
+            "BABY_YETI_PET",
+            "MEGALODON_PET",
+            "SEVERED_PINCER",
+            "REINFORCED_NETTING",
+            "ISOPOD_HUSK",
+            "DISTANT_ECHO",
+            "WATER_HYACINTH",
+            "PISCARY_BOOK",
+            "MAGMA_CORE"
+        ],
+        /*
+         * Select which dyes are considered rare for the mod.
+         * Valid Values: AQUAMARINE, ARCHFIEND, BINGO_BLUE, BONE, BRICK_RED, BYZANTIUM, CARMINE, CELADON, CELESTE, CHOCOLATE, COPPER, CYCLAMEN, DARK_PURPLE, DUNG, EMERALD, FLAME, FOSSIL, FROSTBITTEN, HOLLY, ICEBERG, JADE, LIVID, MANGO, MATCHA, MIDNIGHT, MOCHA, MYTHOLOGICAL, NADESHIKO, NECRON, NYANZA, PEARLESCENT, PELT, PERIWINKLE, PURE_BLACK, PURE_BLUE, PURE_WHITE, PURE_YELLOW, SANGRIA, SECRET, TENTACLE, TREASURE, WILD_STRAWBERRY
+         */
+        "dyeDrops": [
+            "AQUAMARINE",
+            "ARCHFIEND",
+            "BINGO_BLUE",
+            "BONE",
+            "BRICK_RED",
+            "BYZANTIUM",
+            "CARMINE",
+            "CELADON",
+            "CELESTE",
+            "CHOCOLATE",
+            "COPPER",
+            "CYCLAMEN",
+            "DARK_PURPLE",
+            "DUNG",
+            "EMERALD",
+            "FLAME",
+            "FOSSIL",
+            "FROSTBITTEN",
+            "HOLLY",
+            "ICEBERG",
+            "JADE",
+            "LIVID",
+            "MANGO",
+            "MATCHA",
+            "MIDNIGHT",
+            "MOCHA",
+            "MYTHOLOGICAL",
+            "NADESHIKO",
+            "NECRON",
+            "NYANZA",
+            "PEARLESCENT",
+            "PELT",
+            "PERIWINKLE",
+            "PURE_BLACK",
+            "PURE_BLUE",
+            "PURE_WHITE",
+            "PURE_YELLOW",
+            "SANGRIA",
+            "SECRET",
+            "TENTACLE",
+            "TREASURE",
+            "WILD_STRAWBERRY"
+        ],
+        // Shows a custom message when you get a rare drop
+        "customRareDropMessage": true,
+        // Variables: {drop}, {dropcolor}, {mob}, {magic_find}, {count}, {time}, {total}
+        "rareDropMessageFormat": "&6&lRARE DROP! &e{drop} &b(+{magic_find}  Magic Find) &7(Took {count} catches, {time} since last)",
+        // Sends the drop message in party chat, uses the same message as above but removes the colors
+        "rareDropPartyChat": true,
+        // Sends a message when lootshare gives you an item.
+        "lootshareMessage": true,
+        // Toggle and edit the title, subtitle, duration, and preview.
+        "rareDrop": {
+            // Enable this alert and show its settings.
+            "enabled": true,
+            // Supports & color and formatting codes. Placeholders: {drop}, {dropcolor}, {mob}, {magic_find}, {count}, {time}, {total}
+            "titleTemplate": "{dropcolor}&l{drop}",
+            // Leave blank for no subtitle. Supports & codes. Placeholders: {drop}, {dropcolor}, {mob}, {magic_find}, {count}, {time}, {total}
+            "subtitleTemplate": "&b(+{magic_find}  Magic Find)",
+            /*
+             * Time the title stays visible, excluding fades. Rounded to 0.05 seconds (one tick).
+             * Range: 0 - 30
+             */
+            "durationSeconds": 2.0
+        },
+        // Enables the Rare Drops display
+        "rareDropsDisplay": true,
+        // Only show the rare drops when fishing
+        "rareDropsOnlyWhenFishing": true,
+        // Include Dyes in the display
+        "rareDropsDisplayDyes": true,
+        /*
+         * Select which rare drops will appear on the display
+         * Valid Values: CHAIN_END_TIMES, BRIMSTONE_HANDLE, BURNT_TEXTS, RADIOACTIVE_VIAL, OCTOPUS_TENDRIL, TROUBLED_BUBBLE, TIKI_MASK, TITANOBOA_SHED, SNAKE_EYES, LUCKY_CLOVER_CORE, VIBRANT_CORAL, MOUND_OF_SEAGRASS, FLASH_BOOK, DEEP_SEA_ORB, TRUE_ICE, BABY_YETI_PET, MEGALODON_PET, PRINCE_CROWN_JEWEL, SEVERED_PINCER, SCUTTLER_SHELL, PYROCLASM_BOOK, REINFORCED_NETTING, ISOPOD_HUSK, DISTANT_ECHO, WATER_HYACINTH, PISCARY_BOOK, MAGMA_CORE
+         */
+        "displayedRareDrops": [
+            "BURNT_TEXTS",
+            "RADIOACTIVE_VIAL",
+            "TIKI_MASK",
+            "TITANOBOA_SHED",
+            "SNAKE_EYES",
+            "LUCKY_CLOVER_CORE",
+            "FLASH_BOOK",
+            "DEEP_SEA_ORB",
+            "PRINCE_CROWN_JEWEL",
+            "SCUTTLER_SHELL",
+            "PYROCLASM_BOOK",
+            "CHAIN_END_TIMES",
+            "BRIMSTONE_HANDLE",
+            "OCTOPUS_TENDRIL",
+            "TROUBLED_BUBBLE",
+            "VIBRANT_CORAL",
+            "MOUND_OF_SEAGRASS",
+            "TRUE_ICE",
+            "BABY_YETI_PET",
+            "MEGALODON_PET",
+            "SEVERED_PINCER",
+            "REINFORCED_NETTING",
+            "ISOPOD_HUSK",
+            "DISTANT_ECHO",
+            "WATER_HYACINTH",
+            "PISCARY_BOOK",
+            "MAGMA_CORE"
+        ],
+        /*
+         * Drag to reorder the data shown for each drop.
+         * Valid Values: STREAK, AVERAGE, TOTAL, TIME_SINCE
+         */
+        "rareDropsDisplayDataOrder": [
+            "STREAK",
+            "AVERAGE",
+            "TOTAL",
+            "TIME_SINCE"
+        ]
+    },
+    "Party": {
+        // Enables or disables all party commands triggered via chat.
+        "togglePartyCommands": true,
+        // The prefix used to trigger party commands (e.g. !help)
+        "partyCommandPrefix": "!",
+        /*
+         * The cooldown period in seconds for party commands. Set to 0 to disable.
+         * Range: 0 - 10
+         */
+        "spamCooldown": 3.0,
+        /*
+         * Blacklist blocks listed players. Whitelist only allows listed players.
+         * Valid Values: BLACKLIST, WHITELIST
+         */
+        "partyCommandListMode": "BLACKLIST",
+        /*
+         * Player usernames to blacklist or whitelist. Case insensitive.
+         * List Type: String
+         */
+        "partyCommandPlayers": [],
+        // Enables or disables the !help party command.
+        "toggleHelpCommand": true,
+        // Enables or disables the !warp party command.
+        "toggleWarpCommand": true,
+        // Treats the I'm muted message as a !warp command.
+        "warpOnMutedMessage": false,
+        // Enables or disables the !togglewarp party command.
+        "toggleToggleWarpCommand": true,
+        // Enables or disables the !since party command.
+        "toggleSinceCommand": true,
+        // Enables or disables the !streak party command.
+        "toggleStreakCommand": true,
+        // Enables or disables the !allinv party command.
+        "toggleAllInviteCommand": true,
+        // Enables or disables the !pt party command.
+        "toggleTransferCommand": true,
+        // Enables or disables the !coords party command.
+        "toggleCoordsCommand": true,
+        // Enables or disables the !sch party command.
+        "toggleSchCommand": true,
+        // Enables or disables the !xph party command.
+        "toggleXphCommand": true,
+        // Enables or disables the !sc party command.
+        "toggleScCommand": true,
+        // Enables or disables the !pb party command.
+        "togglePbCommand": true,
+        // Enables or disables the !drop party command.
+        "toggleDropCommand": true
+    },
+    "Other": {
+        // Sends a message whenever you're in a lobby you've been in before.
+        "lobbyTracking": true,
+        // Renders the coordinates sent in chat for 30 seconds.
+        "renderChatCoords": false,
+        // Shows seasonal decorations and themes.
+        "seasonalEffects": true,
+        // Replaces the selected arrow's stack size with the actual remaining arrow count.
+        "showActualArrowCount": true,
+        // Shows the currently tracked achievements.
+        "achievementTrackerDisplay": true,
+        // Plays a sound when you unlock an achievement.
+        "achievementSound": true,
+        /*
+         * The volume for the achievement unlock sound in %.
+         * Range: 0 - 500
+         */
+        "achievementVolume": 100,
+        // Toggle and edit the title, subtitle, duration, and preview.
+        "littlefoot": {
+            // Enable this alert and show its settings.
+            "enabled": false,
+            // Supports & color and formatting codes. Placeholders: {name}
+            "titleTemplate": "&6&l[&f&6&l] &3&l{name} &6&l[&f&6&l]",
+            // Leave blank for no subtitle. Supports & codes. Placeholders: {name}
+            "subtitleTemplate": "",
+            /*
+             * Time the title stays visible, excluding fades. Rounded to 0.05 seconds (one tick).
+             * Range: 0 - 30
+             */
+            "durationSeconds": 0.5,
+            // Play this alert's sound when it triggers.
+            "sound": true,
+            /*
+             * Volume of this alert's sound.
+             * Range: 0 - 500
+             */
+            "volume": 100
+        },
+        // Zooms when etherwarping
+        "zoomEtherwarp": false,
+        /*
+         * The GUI scale for tooltips.
+         * Valid Values: DEFAULT, DYNAMIC, SCALE_1, SCALE_2, SCALE_3, SCALE_4
+         */
+        "tooltipGuiScale": "DEFAULT",
+        // Removes the nether fog
+        "removeNetherFog": false,
+        // Sends a prompt to invite player msg when some keywords are said by player
+        "partyInviteMsgs": true,
+        // Hides nearby players armors, nametags and held itens.
+        "hideNearbyPlayers": false,
+        // Only hides nearby players while fishing.
+        "hideNearbyPlayersOnlyWhenFishing": true,
+        /*
+         * Distance in blocks at which other players are hidden.
+         * Range: 1 - 10
+         */
+        "hideNearbyPlayersRadius": 5,
+        /*
+         * Player parts and equipment to keep visible when nearby players are hidden.
+         * Valid Values: NAME_TAG, PLAYER_MODEL, HELMET, CHESTPLATE, LEGGINGS, BOOTS, HELD_ITEMS
+         */
+        "visiblePlayerEquipment": [
+            "BOOTS"
+        ],
+        // Hides armors at any distance, including your own.
+        "hidePlayersGlobally": false,
+        /*
+         * Select what to keep visible.
+         * Valid Values: NAME_TAG, PLAYER_MODEL, HELMET, CHESTPLATE, LEGGINGS, BOOTS, HELD_ITEMS
+         */
+        "globallyVisiblePlayerEquipment": [
+            "NAME_TAG",
+            "PLAYER_MODEL",
+            "HELD_ITEMS"
+        ],
+        // Replaces triggers like :dog: with the respective emoji. Use /rfuemojis to browse and manage emojis.
+        "emojis": true,
+        // Checks for emoji pack updates when Minecraft starts.
+        "autoUpdateEmojis": true,
+        // Use a custom source for emojis. Requires a restart.
+        "useCustomEmojiRepo": false,
+        // Release API URL for the custom emoji pack. Requires a restart.
+        "emojiReleaseUrl": "https://api.github.com/repos/Ricciow/RFU-Emojis/releases/latest",
+        // Pressing Return completes the emoji suggestion instead of sending the message.
+        "returnCompletesEmoji": true,
+        /*
+         * Changes the minimum amount of matching chars required to display the suggestions
+         * Range: 1 - 3
+         */
+        "requiredChars": 2,
+        // Shows the currently equipped pet.
+        "petDisplay": true,
+        // Toggle and edit the title, subtitle, duration, and preview.
+        "petLevelUp": {
+            // Enable this alert and show its settings.
+            "enabled": true,
+            // Supports & color and formatting codes. Placeholders: {pet}, {level}
+            "titleTemplate": "&a&lPET LEVEL UP!",
+            // Leave blank for no subtitle. Supports & codes. Placeholders: {pet}, {level}
+            "subtitleTemplate": "&eYour &6{pet} &eleveled up to level &6{level}&e!",
+            /*
+             * Time the title stays visible, excluding fades. Rounded to 0.05 seconds (one tick).
+             * Range: 0 - 30
+             */
+            "durationSeconds": 2.0,
+            /*
+             * The minimum level for the alert to trigger.
+             * Range: 1 - 200
+             */
+            "minimumLevel": 100
+        },
+        // Toggle and edit the title, subtitle, duration, and preview.
+        "fullInventory": {
+            // Enable this alert and show its settings.
+            "enabled": false,
+            // Supports & color and formatting codes. Placeholders: None
+            "titleTemplate": "&c&lINVENTORY FULL!",
+            // Leave blank for no subtitle. Supports & codes. Placeholders: None
+            "subtitleTemplate": "",
+            /*
+             * Time the title stays visible, excluding fades. Rounded to 0.05 seconds (one tick).
+             * Range: 0 - 30
+             */
+            "durationSeconds": 1.0,
+            // Play this alert's sound when it triggers.
+            "sound": true,
+            /*
+             * Volume of this alert's sound.
+             * Range: 0 - 500
+             */
+            "volume": 100
+        },
+        /*
+         * The GUI scale for the Party Finder screen.
+         * Valid Values: DEFAULT, SCALE_1, SCALE_2, SCALE_3, SCALE_4
+         */
+        "partyFinderGuiScale": "DEFAULT",
+        // Sends a message in chat if there are new parties in the party finder.
+        "partyFinderAlert": false,
+        // Sends a message with a requeue button when your party is dequeued.
+        "partyRequeueAlert": true,
+        // Automatically invites players who request to join your Party Finder listing.
+        "autoAcceptPlayers": false,
+        /*
+         * Keybind to peek the party finder window without opening the GUI.
+         * Type: Integer
+         */
+        "peekPartyFinderKeybind": 0,
+        // Shows the currently boosted dyes
+        "dyeDisplay": false,
+        // Shows the bestiary progress from the tablist. Requires the Bestiary Tablist to work.
+        "bestiaryDisplay": true,
+        // Displays the server's current TPS.
+        "tpsDisplay": false,
+        // Sends a message when a cake expires
+        "outdatedCake": true,
+        // Just hides some selected messages
+        "hideMessages": false,
+        /*
+         * The types of messages that will be hidden
+         * Valid Values: HYPE, AUTOPET, LOOTSHARE, CATCH, COMBO, BLOCKS, THUNDER_SPARK, COCOON, SACKS, CHARM, HURRICANE_BOTTLE, VANQUISHER, TREASURES, BLAZETEKK_RADIO, STEALTH
+         */
+        "hiddenMessageTypes": [
+            "HYPE",
+            "AUTOPET",
+            "LOOTSHARE",
+            "CATCH",
+            "COMBO",
+            "BLOCKS",
+            "THUNDER_SPARK",
+            "COCOON",
+            "SACKS",
+            "CHARM",
+            "HURRICANE_BOTTLE",
+            "VANQUISHER",
+            "TREASURES",
+            "BLAZETEKK_RADIO",
+            "STEALTH"
+        ],
+        // Whether the user has acknowledged the mod's walkthrough.
+        "walkthroughAcknowledged": false,
+        // Automatically accept resource/texture packs sent by the server if you are on Hypixel.
+        "autoAcceptResourcePacks": false,
+        // Saves server-sent resource packs to your local resource packs folder to load them on startup and avoid reloads.
+        "saveResourcePacks": true,
+        // Automatically loads the server-sent resource packs. If disabled, packs are still accepted and saved but not loaded into the game.
+        "autoLoadResourcePacks": true,
+        // Deletes older versions of server resource packs when their hash changes to save disk space.
+        "deleteOldResourcePacks": true,
+        // Patches memory leaks in Elementa
+        "patchElementaMemoryLeaks": true,
+        // Prevents text from being cut off in RFU HUDs, windows and chat suggestions when SkyOcean Text Replacements is enabled.
+        "patchSkyOceanTextWidth": true,
+        // Fix for thin fragments of other text appearing in HUDs and windows.
+        "patchElementaTextBleed": true,
+        /*
+         * Fixes failed casts caused by duplicate interaction packets when holding a fishing rod.
+         * §cUse at your own risk!
+         */
+        "fixFailedCasts": false
+    },
+    "Backend Settings": {
+        // Allows the mod to connect to the RFU backend for features like party finder.
+        "backendAccepted": false,
+        // Internal value to track if the user has made a decision.
+        "decisionMade": false,
+        // Automatically downloads the public Sea Creature config from RFU.
+        "loadScConfigFromBackend": true,
+        // Sends the current dyes in rotation to the RFU back-end when the vincent menu is opened so everyone can know them!
+        "shareDyeData": true
+    },
+    "Developer": {
+        // Enable developer mode.
+        "devMode": false,
+        // Hide malformed texture signature errors, texture signature verification errors, and invalid texture signature warnings in the log.
+        "suppressTextureSignatureLogs": false,
+        /*
+         * Keybind to copy relevant data of the hovered/held item to clipboard.
+         * Type: Integer
+         */
+        "copyItemDataKeybind": 345,
+        /*
+         * Keybind to copy data of all items in the open container to clipboard.
+         * Type: Integer
+         */
+        "copyContainerDataKeybind": 344,
+        // Forces the mod to consider you're inside skyblock.
+        "isInSkyblock": false,
+        // Enable to use a custom backend environment URL.
+        "useCustomBackend": false,
+        // The url which the mod will use for its back-end features
+        "backEndEnvironment": "http://localhost:8081/api",
+        // Enable to use a custom WebSocket environment URL.
+        "useCustomWebSocket": false,
+        // The url which the mod will use for WebSocket features
+        "webSocketEnvironment": "ws://localhost:8080/ws",
+        // Bypasses the requirement of being on Hypixel to connect to the websocket.
+        "bypassHypixelCheck": false
+    }
+}

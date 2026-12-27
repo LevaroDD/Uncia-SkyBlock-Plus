@@ -1,0 +1,16 @@
+{
+  "id": "leopard-skyblock-modpack",
+  "name": "Uncia SkyBlock+",
+  "version": "1",
+  "minecraft": "26.3",
+  "loader": "Fabric",
+  "titleButtonText": "UnciaCore",
+  "titleButton": true,
+  "openOnFirstLaunch": true,
+  "mod": "unciacore 1",
+  "links": {
+    "modrinth": "https://modrinth.com/modpack/leopard-skyblock-modpack",
+    "github": "https://github.com/SnowLeopardSkyBlock/UnciaCore",
+    "discord": ""
+  }
+}

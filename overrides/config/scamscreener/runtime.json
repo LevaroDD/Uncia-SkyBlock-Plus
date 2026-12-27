@@ -1,0 +1,39 @@
+{
+  "version": 4,
+  "enabled": true,
+  "trainingClientId": "beca189f-24ff-45b6-b79b-cec0d93a9068",
+  "trainingUploadRetryCount": 3,
+  "trainingUploadRetryDelaySeconds": 30,
+  "pipeline": {
+    "reviewThreshold": 15
+  },
+  "alerts": {
+    "minimumRiskLevel": "MEDIUM",
+    "autoCaptureLevel": "MEDIUM"
+  },
+  "output": {
+    "showRiskWarningMessage": true,
+    "pingOnRiskWarning": true,
+    "showBlacklistWarningMessage": true,
+    "pingOnBlacklistWarning": true,
+    "showAutoLeaveMessage": true,
+    "debugLogging": false,
+    "disabledEducationMessageIds": []
+  },
+  "review": {
+    "captureEnabled": true,
+    "trainingUploadReminderEnabled": true,
+    "maxEntries": 200
+  },
+  "safety": {
+    "autoLeaveOnBlacklist": false,
+    "muteFilterEnabled": false,
+    "mutePatterns": []
+  },
+  "profiler": {
+    "hudEnabled": false
+  },
+  "debug": {
+    "flags": {}
+  }
+}
