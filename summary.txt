@@ -1,0 +1,1 @@
+A clean, pre-configured Hypixel SkyBlock modpack for Minecraft 26.3 (Fabric): 113 mods, curated visuals and the UnciaCore setup wizard.
