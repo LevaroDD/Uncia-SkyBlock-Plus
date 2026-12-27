@@ -1,8 +1,10 @@
 # Uncia SkyBlock+ — the clean, pre-configured Hypixel SkyBlock modpack
 
-**Uncia SkyBlock+** is a clean, pre-configured Hypixel SkyBlock modpack for **Minecraft 26.3 (Fabric 0.20.1)**. It bundles **113 curated mods**, **22 resource packs** and **3 shader packs** — with hundreds of quality-of-life settings, HUD layouts, routes and keybinds already tuned — plus **UnciaCore**, a built-in setup wizard that lets you switch any profile in one click.
+**Uncia SkyBlock+** is a clean, pre-configured Hypixel SkyBlock modpack for **Minecraft 26.3 (Fabric 0.20.1)**. It bundles **113 curated mods**, **22 resource packs** and **3 shader packs** — with hundreds of quality-of-life settings, HUD layouts, routes and keybinds already tuned — plus **[UnciaCore](https://modrinth.com/mod/unciacore)**, a built-in setup wizard that lets you switch any profile in one click.
 
 One install, one wizard, and you are playing. Spend your time on the grind, not on configuring mods.
+
+> **Links:** [Modrinth](https://modrinth.com/modpack/leopard-skyblock-modpack) · [GitHub](https://github.com/LevaroDD/Uncia-SkyBlock-Plus) · [Issues](https://github.com/LevaroDD/Uncia-SkyBlock-Plus/issues) · [UnciaCore mod](https://modrinth.com/mod/unciacore)
 
 ---
 
@@ -166,6 +168,8 @@ Simple Menu replaces the Minecraft title screen with the **UNCIA SKYBLOCK+** log
 5. Done! The Modrinth App supplies Java 25 and Fabric automatically. Press **F10** in game to toggle shaders, or run `/slc` to reopen the wizard.
 
 > **Updating:** click **Update** on the instance in the Modrinth App. Your selections stay in `unciacore/state.json`; new pack configs are re-applied cleanly.
+
+> **Manual install:** download the latest `uncia-skyblock-plus-1.mrpack` from [GitHub Releases](https://github.com/LevaroDD/Uncia-SkyBlock-Plus/releases/latest) and import it into the Modrinth App (or any `.mrpack`-compatible launcher).
 
 ---
 
@@ -387,7 +391,7 @@ The pack is client-side and ships with macros and auto-actions disabled by defau
 No. Install, launch, and play — the recommended defaults (Balanced 120 FPS, Clean HUD, shaders OFF, curated resource packs) are already applied. The wizard is there when you want to change something.
 
 **Do I need the UnciaCore mod separately?**
-No — the companion mod is bundled with the modpack. It is also published separately on Modrinth for people who want to build their own instance around it.
+No — the companion mod is bundled with the modpack. It is also published separately on Modrinth as [UnciaCore](https://modrinth.com/mod/unciacore) for people who want to build their own instance around it.
 
 ### Installation & support
 
@@ -395,7 +399,7 @@ No — the companion mod is bundled with the modpack. It is also published separ
 Use the Modrinth App — see [Installation](#📥-installation).
 
 **The game won't start or crashes.** 
-Give the instance more RAM (see the table above), and make sure you are on an up-to-date Java 25 runtime (the Modrinth App handles this). If it still fails, open an issue on GitHub with your log.
+Give the instance more RAM (see the table above), and make sure you are on an up-to-date Java 25 runtime (the Modrinth App handles this). If it still fails, [open an issue on GitHub](https://github.com/LevaroDD/Uncia-SkyBlock-Plus/issues) with your log.
 
 **How do I update?**
 Click **Update** in the Modrinth App and pick the latest version. Your choices in `unciacore/state.json` carry over.
@@ -421,6 +425,8 @@ Original Uncia SkyBlock+ work (configs, wizard data, docs, original artwork) and
 
 ---
 
-**Enjoying Uncia SkyBlock+?** Give the project a heart on Modrinth, share it with friends, and report any issues on [GitHub](https://github.com/SnowLeopardSkyBlock/UnciaCore/issues).
+**Enjoying Uncia SkyBlock+?** Give the project a heart on Modrinth, share it with friends, and report any issues on [GitHub](https://github.com/LevaroDD/Uncia-SkyBlock-Plus/issues).
+
+**Source & issues:** [github.com/LevaroDD/Uncia-SkyBlock-Plus](https://github.com/LevaroDD/Uncia-SkyBlock-Plus) · [UnciaCore mod](https://modrinth.com/mod/unciacore)
 
 **Happy grinding!** 🐆❄️
